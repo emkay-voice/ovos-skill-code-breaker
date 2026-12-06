@@ -17,5 +17,6 @@
  "codebreaker.layout_landscape": "Paysage",
  "codebreaker.mode": "Qui devine",
  "codebreaker.guesses": "Essais",
- "codebreaker.intro": "Casse un code de couleurs secret à la voix : dis quatre couleurs, et Emkay dit combien sont à la bonne place et combien sont une bonne couleur à la mauvaise place. Ou laisse Emkay casser ton code. Parties faciles et difficiles, avec le plateau à l'écran. Dis \"joue à Casse-code\"."
+ "codebreaker.intro": "Casse un code de couleurs secret à la voix : dis quatre couleurs, et Emkay dit combien sont à la bonne place et combien sont une bonne couleur à la mauvaise place. Ou laisse Emkay casser ton code. Parties faciles et difficiles, avec le plateau à l'écran. Dis \"joue à Casse-code\".",
+ "codebreaker.rules": "Règles • Emkay cache un code de 4 couleurs parmi 6 (facile : 3 parmi 4, difficile : 5 parmi 8). Une couleur peut revenir plusieurs fois. • Devine-le en disant les couleurs dans l'ordre, par exemple : rouge, bleu, vert, jaune. • Une fiche dorée : une bonne couleur à la bonne place. • Un anneau blanc : une bonne couleur, mais à la mauvaise place. • Casse le code en 10 essais (difficile : 12). • Ou laisse Emkay deviner : imagine un code et réponds à chaque essai avec deux nombres - bonne place, et bonne couleur à la mauvaise place."
 }

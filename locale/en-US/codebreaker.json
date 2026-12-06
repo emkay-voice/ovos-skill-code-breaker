@@ -87,8 +87,7 @@
  "help": [
   "help",
   "how do i play",
-  "what do i do",
-  "rules"
+  "what do i do"
  ],
  "history": [
   "what have i guessed",
@@ -237,5 +236,20 @@
   "layout_landscape": "Lying (landscape)",
   "mode": "Who guesses",
   "guesses": "Guesses"
- }
+ },
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "Emkay hides a code of 4 colours from 6 (easy: 3 from 4, hard: 5 from 8). A colour can come more than once.",
+  "Guess it by saying the colours in order, for example: red, blue, green, yellow.",
+  "A gold pin: a right colour in the right place.",
+  "A white ring: a right colour, but in the wrong place.",
+  "Crack the code in 10 guesses (hard: 12).",
+  "Or let Emkay guess: think of a code, and answer each guess with two numbers - right place, and right colour in the wrong place."
+ ]
 }

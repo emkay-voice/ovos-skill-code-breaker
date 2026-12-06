@@ -17,5 +17,6 @@
  "codebreaker.layout_landscape": "Liggende",
  "codebreaker.mode": "Hvem gjetter",
  "codebreaker.guesses": "Gjetninger",
- "codebreaker.intro": "Knekk en hemmelig fargekode med stemmen: si fire farger, så forteller Emkay hvor mange som er på riktig plass og hvor mange som er en riktig farge på feil plass. Eller la Emkay knekke koden din. Lette og vanskelige spill, med brettet på skjermen. Si \"spill Kodeknekker\"."
+ "codebreaker.intro": "Knekk en hemmelig fargekode med stemmen: si fire farger, så forteller Emkay hvor mange som er på riktig plass og hvor mange som er en riktig farge på feil plass. Eller la Emkay knekke koden din. Lette og vanskelige spill, med brettet på skjermen. Si \"spill Kodeknekker\".",
+ "codebreaker.rules": "Regler • Emkay gjemmer en kode med 4 farger av 6 (lett: 3 av 4, vanskelig: 5 av 8). En farge kan komme flere ganger. • Gjett den ved å si fargene i rekkefølge, for eksempel: rød, blå, grønn, gul. • En gullpinne: en riktig farge på riktig plass. • En hvit ring: en riktig farge, men på feil plass. • Knekk koden på 10 gjetninger (vanskelig: 12). • Eller la Emkay gjette: finn på en kode, og svar på hver gjetning med to tall - riktig plass, og riktig farge på feil plass."
 }

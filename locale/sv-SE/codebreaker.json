@@ -92,8 +92,7 @@
  "help": [
   "hjälp",
   "hur spelar man",
-  "vad ska jag göra",
-  "reglerna"
+  "vad ska jag göra"
  ],
  "history": [
   "vad har jag gissat",
@@ -236,5 +235,20 @@
   "layout_landscape": "Liggande",
   "mode": "Vem gissar",
   "guesses": "Gissningar"
- }
+ },
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Emkay gömmer en kod med 4 färger av 6 (lätt: 3 av 4, svår: 5 av 8). En färg kan komma flera gånger.",
+  "Gissa den genom att säga färgerna i ordning, till exempel: röd, blå, grön, gul.",
+  "En guldpinne: en rätt färg på rätt plats.",
+  "En vit ring: en rätt färg, men på fel plats.",
+  "Knäck koden på 10 gissningar (svår: 12).",
+  "Eller låt Emkay gissa: hitta på en kod och svara på varje gissning med två tal - rätt plats, och rätt färg på fel plats."
+ ]
 }

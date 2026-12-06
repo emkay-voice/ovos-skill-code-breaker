@@ -17,5 +17,6 @@
  "codebreaker.layout_landscape": "Horizontal",
  "codebreaker.mode": "Quién adivina",
  "codebreaker.guesses": "Intentos",
- "codebreaker.intro": "Descifra un código de colores secreto con la voz: di cuatro colores, y Emkay dice cuántos están en su sitio y cuántos son un color correcto en el sitio equivocado. O deja que Emkay descifre tu código. Partidas fáciles y difíciles, con el tablero en la pantalla. Di \"juega a Rompecódigos\"."
+ "codebreaker.intro": "Descifra un código de colores secreto con la voz: di cuatro colores, y Emkay dice cuántos están en su sitio y cuántos son un color correcto en el sitio equivocado. O deja que Emkay descifre tu código. Partidas fáciles y difíciles, con el tablero en la pantalla. Di \"juega a Rompecódigos\".",
+ "codebreaker.rules": "Reglas • Emkay esconde un código de 4 colores entre 6 (fácil: 3 entre 4, difícil: 5 entre 8). Un color puede repetirse. • Adivínalo diciendo los colores en orden, por ejemplo: rojo, azul, verde, amarillo. • Una clavija dorada: un color correcto en su sitio. • Un anillo blanco: un color correcto, pero en el sitio equivocado. • Descifra el código en 10 intentos (difícil: 12). • O deja que Emkay adivine: piensa un código y responde a cada intento con dos números - en su sitio, y color correcto en el sitio equivocado."
 }

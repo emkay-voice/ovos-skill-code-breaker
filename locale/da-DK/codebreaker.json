@@ -100,8 +100,7 @@
  "help": [
   "hjælp",
   "hvordan spiller man",
-  "hvad skal jeg gøre",
-  "reglerne"
+  "hvad skal jeg gøre"
  ],
  "history": [
   "hvad har jeg gættet",
@@ -244,5 +243,20 @@
   "layout_landscape": "Liggende",
   "mode": "Hvem gætter",
   "guesses": "Gæt"
- }
+ },
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Emkay gemmer en kode på 4 farver af 6 (let: 3 af 4, svær: 5 af 8). En farve kan komme flere gange.",
+  "Gæt den ved at sige farverne i rækkefølge, fx: rød, blå, grøn, gul.",
+  "En guldprik: en rigtig farve på rigtig plads.",
+  "En hvid ring: en rigtig farve, men på forkert plads.",
+  "Knæk koden på 10 gæt (svær: 12).",
+  "Eller lad Emkay gætte: find på en kode, og svar på hvert gæt med to tal - rigtig plads, og rigtig farve på forkert plads."
+ ]
 }

@@ -85,8 +85,7 @@
  "help": [
   "laguntza",
   "nola jokatzen da",
-  "zer egin behar dut",
-  "arauak"
+  "zer egin behar dut"
  ],
  "history": [
   "zer saiatu dut",
@@ -229,5 +228,19 @@
   "layout_landscape": "Horizontala",
   "mode": "Nork asmatzen du",
   "guesses": "Saiakerak"
- }
+ },
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Emkayk 6 koloretatik 4ko kode bat ezkutatzen du (erraza: 4tik 3, zaila: 8tik 5). Kolore bat errepika daiteke.",
+  "Asmatu koloreak ordenan esanez, adibidez: gorria, urdina, berdea, horia.",
+  "Urrezko ziria: kolore zuzena toki egokian.",
+  "Eraztun zuria: kolore zuzena, baina toki okerrean.",
+  "Hautsi kodea 10 saiakeratan (zaila: 12).",
+  "Edo utzi Emkayri asmatzen: pentsa kode bat, eta erantzun saiakera bakoitzari bi zenbakirekin - toki egokian, eta kolore zuzena toki okerrean."
+ ]
 }

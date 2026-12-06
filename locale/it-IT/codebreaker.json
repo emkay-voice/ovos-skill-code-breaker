@@ -93,8 +93,7 @@
  "help": [
   "aiuto",
   "come si gioca",
-  "cosa devo fare",
-  "regole"
+  "cosa devo fare"
  ],
  "history": [
   "cosa ho provato",
@@ -237,5 +236,20 @@
   "layout_landscape": "Orizzontale",
   "mode": "Chi indovina",
   "guesses": "Tentativi"
- }
+ },
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Emkay nasconde un codice di 4 colori tra 6 (facile: 3 tra 4, difficile: 5 tra 8). Un colore può ripetersi.",
+  "Indovinalo dicendo i colori in ordine, per esempio: rosso, blu, verde, giallo.",
+  "Un piolo d'oro: un colore giusto al posto giusto.",
+  "Un anello bianco: un colore giusto, ma al posto sbagliato.",
+  "Scassa il codice in 10 tentativi (difficile: 12).",
+  "Oppure lascia indovinare Emkay: pensa a un codice e rispondi a ogni tentativo con due numeri - posto giusto, e colore giusto al posto sbagliato."
+ ]
 }

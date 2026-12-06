@@ -26,6 +26,9 @@ only its rules (engine.py) and its picture (picture.py).
 * The picture is drawn for a lying or a standing screen, as the screen says
   (ovos-phal-plugin-browser) or as set.
 * The control panel's page asks ovos.<bus>.status/start/reset/stop.
+* "Show the rules" (words "rules_q") puts the rules (words "rules_page", a
+  list of short lines) on the screen as a page of their own and reads them;
+  the next turn shows the board again.
 
 The same file is in every board game of emkay-voice; keep them alike.
 
@@ -52,6 +55,43 @@ from ovos_workshop.skills.converse import ConversationalSkill
 def normalize(text):
     text = unicodedata.normalize("NFKC", str(text or "")).lower()
     return " ".join(re.sub(r"[^\w\s]", " ", text).split())
+
+
+def wrap(text, width):
+    """Lines of at most width characters (words are not broken)."""
+    lines, line = [], ""
+    for word in str(text).split():
+        if line and len(line) + 1 + len(word) > width:
+            lines.append(line)
+            line = word
+        else:
+            line = f"{line} {word}".strip()
+    return lines + ([line] if line else [])
+
+
+def rules_page(title, rules, portrait=False, background="#0b1020", accent="#ffd23f"):
+    """The rules as a page: the title, and each rule as a bullet, wrapped to fit."""
+    from xml.sax.saxutils import escape
+    W, H = (480, 960) if portrait else (800, 500)
+    width = 30 if portrait else 54
+    size = 22 if portrait else 21
+    step = size * 1.38
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">',
+           f'<rect width="{W}" height="{H}" fill="{background}"/>',
+           f'<text x="{W / 2}" y="{58 if portrait else 46}" text-anchor="middle" font-size="{30 if portrait else 28}" '
+           f'font-weight="bold" letter-spacing="3" fill="{accent}" font-family="DejaVu Sans, Arial, sans-serif">'
+           f'{escape(str(title).upper())}</text>']
+    y = (110 if portrait else 84)
+    for rule in rules:
+        lines = wrap(rule, width)
+        out.append(f'<circle cx="{28}" cy="{y - size * 0.35:.1f}" r="4.5" fill="{accent}"/>')
+        for line in lines:
+            out.append(f'<text x="44" y="{y:.1f}" font-size="{size}" fill="#eef2ff" '
+                       f'font-family="DejaVu Sans, Arial, sans-serif">{escape(line)}</text>')
+            y += step
+        y += step * 0.35
+    out.append("</svg>")
+    return "".join(out)
 
 
 def data_url(svg):
@@ -258,6 +298,9 @@ class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
         if self.match(utterance, "restart"):
             self.start(fresh=True, utterance=utterance)
             return
+        if self.match(utterance, "rules_q"):
+            self.show_rules()
+            return
         game = self.game
         game.words = self._words()
         answer = game.handle(utterance)
@@ -355,6 +398,22 @@ class BoardGameSkill(ConversationalSkill, OVOSCommonPlaybackSkill):
         self.gui["fill"] = "PreserveAspectFit"
         self.gui["background_color"] = self.BACKGROUND
         self.gui.show_page("SYSTEM_ImageFrame", override_idle=True)
+
+    def show_rules(self):
+        """The rules on the screen, and read aloud (the board comes back with the next turn)."""
+        words = self._words()
+        rules = words.get("rules_page", [])
+        if self.setting("pictures"):
+            accent = getattr(self, "ACCENT", "#ffd23f")
+            self.gui["image"] = data_url(rules_page(words["title"], rules, self.portrait(), self.BACKGROUND, accent))
+            self.gui["title"] = words["title"]
+            self.gui["caption"] = ""
+            self.gui["fill"] = "PreserveAspectFit"
+            self.gui["background_color"] = self.BACKGROUND
+            self.gui.show_page("SYSTEM_ImageFrame", override_idle=True)
+        self.speak(" ".join(rules), expect_response=bool(self.game))
+        if self.game:
+            self._keep_active()
 
     # -- the control panel ----------------------------------------------------------------
 

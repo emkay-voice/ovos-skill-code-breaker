@@ -88,8 +88,7 @@
  "help": [
   "axuda",
   "como se xoga",
-  "que teño que facer",
-  "regras"
+  "que teño que facer"
  ],
  "history": [
   "que probei",
@@ -232,5 +231,20 @@
   "layout_landscape": "Horizontal",
   "mode": "Quen adiviña",
   "guesses": "Intentos"
- }
+ },
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Emkay agocha un código de 4 cores entre 6 (fácil: 3 entre 4, difícil: 5 entre 8). Unha cor pode repetirse.",
+  "Adivíñao dicindo as cores en orde, por exemplo: vermello, azul, verde, amarelo.",
+  "Un pino dourado: unha cor correcta no seu sitio.",
+  "Un anel branco: unha cor correcta, pero no sitio equivocado.",
+  "Rompe o código en 10 intentos (difícil: 12).",
+  "Ou deixa que Emkay adiviñe: pensa un código e responde cada intento con dous números - no seu sitio, e cor correcta no sitio equivocado."
+ ]
 }

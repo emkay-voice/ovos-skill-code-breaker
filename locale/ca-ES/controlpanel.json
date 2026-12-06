@@ -17,5 +17,6 @@
  "codebreaker.layout_landscape": "Horitzontal",
  "codebreaker.mode": "Qui endevina",
  "codebreaker.guesses": "Intents",
- "codebreaker.intro": "Trenca un codi secret de colors amb la veu: digues quatre colors, i l'Emkay diu quants són al seu lloc i quants són un color correcte al lloc equivocat. O deixa que l'Emkay trenqui el teu codi. Partides fàcils i difícils, amb el tauler a la pantalla. Digues \"juga a Trencacodis\"."
+ "codebreaker.intro": "Trenca un codi secret de colors amb la veu: digues quatre colors, i l'Emkay diu quants són al seu lloc i quants són un color correcte al lloc equivocat. O deixa que l'Emkay trenqui el teu codi. Partides fàcils i difícils, amb el tauler a la pantalla. Digues \"juga a Trencacodis\".",
+ "codebreaker.rules": "Regles • L'Emkay amaga un codi de 4 colors entre 6 (fàcil: 3 entre 4, difícil: 5 entre 8). Un color es pot repetir. • Endevina'l dient els colors en ordre, per exemple: vermell, blau, verd, groc. • Una clavilla daurada: un color correcte al seu lloc. • Un anell blanc: un color correcte, però al lloc equivocat. • Trenca el codi en 10 intents (difícil: 12). • O deixa que l'Emkay endevini: pensa un codi i respon cada intent amb dos nombres - al seu lloc, i color correcte al lloc equivocat."
 }

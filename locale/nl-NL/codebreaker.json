@@ -88,8 +88,7 @@
  "help": [
   "help",
   "hoe speel je",
-  "wat moet ik doen",
-  "regels"
+  "wat moet ik doen"
  ],
  "history": [
   "wat heb ik geraden",
@@ -232,5 +231,20 @@
   "layout_landscape": "Liggend",
   "mode": "Wie raadt",
   "guesses": "Pogingen"
- }
+ },
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Emkay verstopt een code van 4 kleuren uit 6 (makkelijk: 3 uit 4, moeilijk: 5 uit 8). Een kleur kan vaker voorkomen.",
+  "Raad hem door de kleuren op volgorde te zeggen, bijvoorbeeld: rood, blauw, groen, geel.",
+  "Een gouden pin: een goede kleur op de goede plek.",
+  "Een witte ring: een goede kleur, maar op de verkeerde plek.",
+  "Kraak de code in 10 pogingen (moeilijk: 12).",
+  "Of laat Emkay raden: bedenk een code en antwoord op elke poging met twee getallen - goede plek, en goede kleur op de verkeerde plek."
+ ]
 }

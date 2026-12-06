@@ -103,7 +103,8 @@ def test_panel(skill):
     skill.bus.emit(Message(f"ovos.{skill.BUS}.status"))
     assert replies[-1]["saved"] and replies[-1]["playing"]
     page = load(ROOT / "controlpanel.json")
-    for row in page["blocks"][1]["rows"][2:]:
+    status = next(b for b in page["blocks"] if b["type"] == "status")
+    for row in status["rows"][2:]:
         key = row["value"].strip("{}")
         assert key in replies[-1], key
     skill.bus.emit(Message(f"ovos.{skill.BUS}.reset"))
@@ -121,3 +122,13 @@ def test_every_language_has_the_page_texts():
         assert not missing, (lang, missing)
         store = load(ROOT / "locale" / lang / "skill.json")
         assert store["name"] and store["description"] and store["examples"], lang
+
+
+def test_rules_page(skill, words):
+    skill.start()
+    skill.said.clear()
+    skill.play_turn(words["rules_q"][0])
+    svg = _picture(skill)
+    assert words["rules_page"][0].split()[0] in svg
+    assert skill.said and skill.game is not None
+    assert len(words["rules_page"]) >= 3

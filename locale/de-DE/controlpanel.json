@@ -17,5 +17,6 @@
  "codebreaker.layout_landscape": "Querformat",
  "codebreaker.mode": "Wer rät",
  "codebreaker.guesses": "Versuche",
- "codebreaker.intro": "Knacke einen geheimen Farbcode per Stimme: Sag vier Farben, und Emkay sagt, wie viele am richtigen Platz sind und wie viele eine richtige Farbe am falschen Platz. Oder lass Emkay deinen Code knacken. Leichte und schwere Spiele, mit dem Brett auf dem Bildschirm. Sag \"spiele Codeknacker\"."
+ "codebreaker.intro": "Knacke einen geheimen Farbcode per Stimme: Sag vier Farben, und Emkay sagt, wie viele am richtigen Platz sind und wie viele eine richtige Farbe am falschen Platz. Oder lass Emkay deinen Code knacken. Leichte und schwere Spiele, mit dem Brett auf dem Bildschirm. Sag \"spiele Codeknacker\".",
+ "codebreaker.rules": "Regeln • Emkay versteckt einen Code aus 4 von 6 Farben (leicht: 3 von 4, schwer: 5 von 8). Eine Farbe kann mehrmals vorkommen. • Rate ihn, indem du die Farben der Reihe nach sagst, zum Beispiel: rot, blau, grün, gelb. • Ein goldener Stift: eine richtige Farbe am richtigen Platz. • Ein weißer Ring: eine richtige Farbe, aber am falschen Platz. • Knacke den Code in 10 Versuchen (schwer: 12). • Oder lass Emkay raten: denk dir einen Code aus und antworte auf jeden Versuch mit zwei Zahlen - richtiger Platz, und richtige Farbe am falschen Platz."
 }

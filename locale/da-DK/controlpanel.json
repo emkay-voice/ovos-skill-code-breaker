@@ -17,5 +17,6 @@
  "codebreaker.layout_landscape": "Liggende",
  "codebreaker.mode": "Hvem gætter",
  "codebreaker.guesses": "Gæt",
- "codebreaker.intro": "Knæk en hemmelig farvekode med stemmen: sig fire farver, og Emkay fortæller, hvor mange der er på rigtig plads, og hvor mange der er en rigtig farve på forkert plads. Eller lad Emkay knække din kode. Lette og svære spil, med brættet på skærmen. Sig \"spil Kodeknækker\"."
+ "codebreaker.intro": "Knæk en hemmelig farvekode med stemmen: sig fire farver, og Emkay fortæller, hvor mange der er på rigtig plads, og hvor mange der er en rigtig farve på forkert plads. Eller lad Emkay knække din kode. Lette og svære spil, med brættet på skærmen. Sig \"spil Kodeknækker\".",
+ "codebreaker.rules": "Regler • Emkay gemmer en kode på 4 farver af 6 (let: 3 af 4, svær: 5 af 8). En farve kan komme flere gange. • Gæt den ved at sige farverne i rækkefølge, fx: rød, blå, grøn, gul. • En guldprik: en rigtig farve på rigtig plads. • En hvid ring: en rigtig farve, men på forkert plads. • Knæk koden på 10 gæt (svær: 12). • Eller lad Emkay gætte: find på en kode, og svar på hvert gæt med to tal - rigtig plads, og rigtig farve på forkert plads."
 }

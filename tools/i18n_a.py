@@ -376,3 +376,5 @@ L["ca-ES"] = dict(
 if __name__ == "__main__":
     for lang, data in L.items():
         write(ROOT, lang, data)
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / 'tools' / 'i18n_rules.py')], check=True)

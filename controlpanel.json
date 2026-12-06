@@ -12,6 +12,10 @@
    "text": "codebreaker.intro"
   },
   {
+   "type": "text",
+   "text": "codebreaker.rules"
+  },
+  {
    "type": "status",
    "heading": "codebreaker.game",
    "query": "ovos.codebreaker.status",

@@ -96,8 +96,7 @@
  "help": [
   "hilfe",
   "wie spielt man",
-  "was muss ich tun",
-  "regeln"
+  "was muss ich tun"
  ],
  "history": [
   "was habe ich geraten",
@@ -240,5 +239,20 @@
   "layout_landscape": "Querformat",
   "mode": "Wer rät",
   "guesses": "Versuche"
- }
+ },
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Emkay versteckt einen Code aus 4 von 6 Farben (leicht: 3 von 4, schwer: 5 von 8). Eine Farbe kann mehrmals vorkommen.",
+  "Rate ihn, indem du die Farben der Reihe nach sagst, zum Beispiel: rot, blau, grün, gelb.",
+  "Ein goldener Stift: eine richtige Farbe am richtigen Platz.",
+  "Ein weißer Ring: eine richtige Farbe, aber am falschen Platz.",
+  "Knacke den Code in 10 Versuchen (schwer: 12).",
+  "Oder lass Emkay raten: denk dir einen Code aus und antworte auf jeden Versuch mit zwei Zahlen - richtiger Platz, und richtige Farbe am falschen Platz."
+ ]
 }

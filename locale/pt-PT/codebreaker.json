@@ -90,8 +90,7 @@
  "help": [
   "ajuda",
   "como se joga",
-  "o que eu faço",
-  "regras"
+  "o que eu faço"
  ],
  "history": [
   "o que é que eu tentei",
@@ -234,5 +233,20 @@
   "layout_landscape": "Paisagem",
   "mode": "Quem adivinha",
   "guesses": "Tentativas"
- }
+ },
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "A Emkay esconde um código de 4 cores entre 6 (fácil: 3 entre 4, difícil: 5 entre 8). Uma cor pode repetir-se.",
+  "Adivinha dizendo as cores por ordem, por exemplo: vermelho, azul, verde, amarelo.",
+  "Um pino dourado: uma cor certa no sítio certo.",
+  "Um anel branco: uma cor certa, mas no sítio errado.",
+  "Quebra o código em 10 tentativas (difícil: 12).",
+  "Ou deixa a Emkay adivinhar: pensa num código e responde a cada tentativa com dois números - sítio certo, e cor certa no sítio errado."
+ ]
 }

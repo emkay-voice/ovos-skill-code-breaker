@@ -13,19 +13,22 @@ code. The board is on the screen. Made for [Emkay](https://emkay.ai), works on a
 "play Code Breaker"                 "start Code Breaker over"
 "red, red, blue, green"             "what have I guessed?"
 "how many guesses are left?"        "which colours are there?"
-"I give up"                         "help"
+"I give up"                         "help"   "show the rules"
 "play Code Breaker, you guess"      "two and one"   "none"   "all right"   "undo"
 "play an easy Code Breaker"         "play a hard Code Breaker"
 "stop playing"
 
 "spil Kodeknækker", "rød, blå, grøn, gul", "spil Kodeknækker, du gætter", "to og en",
-"hvad har jeg gættet", "jeg giver op", "stop spillet"                     (Danish)
+"hvad har jeg gættet", "vis reglerne", "jeg giver op", "stop spillet"                     (Danish)
 ```
 
 While you play, everything you say goes to the game first – before any other skill – until you
 say *stop* or *stop playing* (the game is saved), or a few minutes pass in silence.
 
 ## How it plays
+
+*"Show the rules"* puts the rules on the screen as a page of their own, and Emkay reads them – so
+everybody at the table plays by the same rules. They are on the skill's page in the control panel too.
 
 **You crack Emkay's code.** Say the colours in order. Colours can come more than once. The answer:
 
