@@ -1,0 +1,240 @@
+{
+ "title": "Casse-code",
+ "names": [
+  "casse code",
+  "casse-code",
+  "le jeu du code",
+  "le code couleur",
+  "casse le code",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "rouge",
+   "rouges"
+  ],
+  "blue": [
+   "bleu",
+   "bleue",
+   "bleus"
+  ],
+  "green": [
+   "vert",
+   "verte",
+   "verts"
+  ],
+  "yellow": [
+   "jaune",
+   "jaunes"
+  ],
+  "purple": [
+   "violet",
+   "violette",
+   "mauve"
+  ],
+  "orange": [
+   "orange"
+  ],
+  "pink": [
+   "rose",
+   "roses"
+  ],
+  "white": [
+   "blanc",
+   "blanche",
+   "blancs"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "zéro",
+   "aucun",
+   "aucune",
+   "rien"
+  ],
+  "1": [
+   "un",
+   "une"
+  ],
+  "2": [
+   "deux"
+  ],
+  "3": [
+   "trois"
+  ],
+  "4": [
+   "quatre"
+  ],
+  "5": [
+   "cinq"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "facile",
+   "pour les enfants",
+   "simple"
+  ],
+  "hard": [
+   "difficile",
+   "dur"
+  ]
+ },
+ "you_guess": [
+  "tu devines",
+  "devine mon code",
+  "emkay devine",
+  "je fais le code",
+  "j'invente un code",
+  "je choisis un code",
+  "tu casses"
+ ],
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est-ce que je dois faire",
+  "règles"
+ ],
+ "history": [
+  "qu'est-ce que j'ai proposé",
+  "mes essais",
+  "les essais",
+  "répète les essais",
+  "qu'est-ce que tu as proposé"
+ ],
+ "colours_q": [
+  "quelles couleurs",
+  "les couleurs",
+  "quelles sont les couleurs"
+ ],
+ "left_q": [
+  "combien d'essais",
+  "essais restants",
+  "combien de coups"
+ ],
+ "give_up": [
+  "j'abandonne",
+  "abandonner",
+  "dis le code",
+  "quel est le code",
+  "montre le code"
+ ],
+ "undo": [
+  "annuler",
+  "reprends",
+  "c'était faux",
+  "mauvaise réponse",
+  "je me suis trompé"
+ ],
+ "all_right": [
+  "tout bon",
+  "toutes",
+  "tu l'as",
+  "trouvé",
+  "c'est ça",
+  "correct",
+  "toutes à la bonne place"
+ ],
+ "none_right": [
+  "aucun",
+  "aucune",
+  "rien"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie",
+  "un nouveau code"
+ ],
+ "say": {
+  "intro": "Bienvenue dans Casse-code !",
+  "welcome_back": "Bon retour dans Casse-code.",
+  "bye": "La partie est sauvegardée. Dis joue à Casse-code pour continuer.",
+  "list": "{items} et {last}",
+  "rules_break": "J'ai caché un code de {pegs} couleurs, parmi {colours}. Une couleur peut revenir plusieurs fois. Devine-le en disant {pegs} couleurs dans l'ordre. Je te dis combien sont à la bonne place, et combien d'autres sont une bonne couleur à la mauvaise place. Tu as {max} essais.",
+  "rules_make": "Imagine un code de {pegs} couleurs, parmi {colours}, et je vais le casser. Les couleurs peuvent se répéter. Pour chacun de mes essais, dis-moi deux nombres : combien sont à la bonne place, et combien d'autres sont une bonne couleur à la mauvaise place. Par exemple : deux et un.",
+  "status_break": "L'essai {n} était {code} : {feedback} Il te reste {left} essais.",
+  "fb": "{right} à la bonne place, et {place} bonne couleur à la mauvaise place.",
+  "fb_none": "Aucune de ces couleurs n'est dans le code.",
+  "left": "Encore {left} essais.",
+  "cracked": [
+   "Tu as cassé le code en {n} essais ! Bravo, casse-code !",
+   "Cassé ! {n} essais - impressionnant !"
+  ],
+  "out_of_guesses": "Plus d'essais. Le code était {code}. Réessaie - dis nouvelle partie.",
+  "gave_up": "Le code était {code}. Plus de chance la prochaine fois !",
+  "say_colours": "Dis {pegs} couleurs dans l'ordre, par exemple rouge, bleu, vert, jaune.",
+  "wrong_count": "J'ai entendu {got} couleurs, mais le code en a {pegs}. Dis les {pegs} dans l'ordre.",
+  "not_in_game": "{colour} n'est pas dans ce jeu. Les couleurs sont {colours}.",
+  "colours_are": "Les couleurs sont {colours}.",
+  "no_guesses": "Pas encore d'essais.",
+  "history_line": "Essai {n} : {code} - {feedback}",
+  "help_break": "Dis {pegs} couleurs dans l'ordre pour deviner mon code. Les couleurs sont {colours}. Tu peux aussi demander combien d'essais il reste, ce que tu as proposé, ou dire j'abandonne.",
+  "help_make": "Je devine ton code de {pegs} couleurs. Réponds à chaque essai avec deux nombres : bonne place, et bonne couleur à la mauvaise place. Dis tout bon quand je l'ai, ou annuler si tu as mal répondu.",
+  "my_guess": "Essai {n} : {code} ?",
+  "ask_again": "Mon essai est {code}. Combien à la bonne place, et combien de bonnes couleurs à la mauvaise place ?",
+  "answer_how": "Dis deux nombres : combien à la bonne place, et combien de bonnes couleurs à la mauvaise place. Par exemple : un et deux, ou aucun.",
+  "cannot_be": "Ce n'est pas possible - le code n'a que {pegs} couleurs. Réessaie.",
+  "i_cracked": [
+   "J'ai cassé ton code en {n} essais !",
+   "Trouvé ! {n} essais - ton code est cassé."
+  ],
+  "i_give_up": "Je n'ai plus d'essais - ton code m'a battu ! Bravo.",
+  "no_code_fits": "Hum, aucun code ne correspond à toutes tes réponses. L'une d'elles doit être fausse - dis annuler pour reprendre la dernière.",
+  "undone": "Ta dernière réponse est annulée.",
+  "nothing_to_undo": "Il n'y a encore rien à annuler."
+ },
+ "panel": {
+  "left": "Essais restants",
+  "colours": "Couleurs",
+  "right_place": "bonne place",
+  "wrong_place": "bonne couleur, mauvaise place",
+  "won_break": "Cassé !",
+  "lost_break": "Le code a gagné",
+  "won_make": "Ton code a tenu !",
+  "lost_make": "Emkay l'a cassé !",
+  "mode_break": "Tu devines le code d'Emkay",
+  "mode_make": "Emkay devine ton code"
+ },
+ "store": {
+  "name": "Casse-code",
+  "description": "Casse un code de couleurs secret à la voix : dis quatre couleurs, et Emkay dit combien sont à la bonne place et combien sont une bonne couleur à la mauvaise place. Ou laisse Emkay casser ton code. Parties faciles et difficiles, avec le plateau à l'écran. Dis \"joue à Casse-code\".",
+  "examples": [
+   "joue à Casse-code",
+   "rouge, bleu, vert, jaune",
+   "joue à Casse-code, tu devines",
+   "deux et un",
+   "joue à un Casse-code facile",
+   "qu'est-ce que j'ai proposé",
+   "j'abandonne",
+   "arrête de jouer"
+  ]
+ },
+ "cp": {
+  "title": "Casse-code",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "mode": "Qui devine",
+  "guesses": "Essais"
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "title": "Trencacodis",
+ "names": [
+  "trencacodis",
+  "trenca codis",
+  "el joc del codi",
+  "el codi de colors",
+  "trenca el codi",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "vermell",
+   "vermella"
+  ],
+  "blue": [
+   "blau",
+   "blava"
+  ],
+  "green": [
+   "verd",
+   "verda"
+  ],
+  "yellow": [
+   "groc",
+   "groga"
+  ],
+  "purple": [
+   "lila",
+   "morat",
+   "morada"
+  ],
+  "orange": [
+   "taronja"
+  ],
+  "pink": [
+   "rosa"
+  ],
+  "white": [
+   "blanc",
+   "blanca"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "zero",
+   "cap",
+   "res"
+  ],
+  "1": [
+   "un",
+   "una"
+  ],
+  "2": [
+   "dos",
+   "dues"
+  ],
+  "3": [
+   "tres"
+  ],
+  "4": [
+   "quatre"
+  ],
+  "5": [
+   "cinc"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "fàcil",
+   "facil",
+   "per a nens",
+   "senzill"
+  ],
+  "hard": [
+   "difícil",
+   "dificil",
+   "dur"
+  ]
+ },
+ "you_guess": [
+  "tu endevines",
+  "endevina el meu codi",
+  "emkay endevina",
+  "jo faig el codi",
+  "jo penso un codi",
+  "tu trenques"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de fer",
+  "regles"
+ ],
+ "history": [
+  "què he provat",
+  "els meus intents",
+  "els intents",
+  "repeteix els intents",
+  "què has provat"
+ ],
+ "colours_q": [
+  "quins colors",
+  "els colors",
+  "quins són els colors"
+ ],
+ "left_q": [
+  "quants intents",
+  "intents que queden",
+  "quantes vegades"
+ ],
+ "give_up": [
+  "em rendeixo",
+  "rendir-se",
+  "digues el codi",
+  "quin és el codi",
+  "ensenya el codi"
+ ],
+ "undo": [
+  "desfés",
+  "retira-ho",
+  "això estava malament",
+  "resposta equivocada",
+  "m'he equivocat"
+ ],
+ "all_right": [
+  "tots bé",
+  "tots",
+  "ja el tens",
+  "trencat",
+  "és aquest",
+  "correcte",
+  "tots al seu lloc"
+ ],
+ "none_right": [
+  "cap",
+  "res",
+  "cap de bé"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou",
+  "un codi nou"
+ ],
+ "say": {
+  "intro": "Benvingut a Trencacodis!",
+  "welcome_back": "Benvingut de nou a Trencacodis.",
+  "bye": "La partida està desada. Digues juga a Trencacodis per continuar.",
+  "list": "{items} i {last}",
+  "rules_break": "He amagat un codi de {pegs} colors, entre {colours}. Un color es pot repetir. Endevina'l dient {pegs} colors en ordre. Et dic quants són al seu lloc i quants més són un color correcte al lloc equivocat. Tens {max} intents.",
+  "rules_make": "Pensa un codi de {pegs} colors, entre {colours}, i jo el trencaré. Els colors es poden repetir. Per a cada intent meu, digues-me dos nombres: quants són al seu lloc i quants més són un color correcte al lloc equivocat. Per exemple: dos i un.",
+  "status_break": "L'intent {n} va ser {code}: {feedback} Et queden {left} intents.",
+  "fb": "{right} al seu lloc, i {place} color correcte al lloc equivocat.",
+  "fb_none": "Cap d'aquests colors no és al codi.",
+  "left": "Queden {left} intents.",
+  "cracked": [
+   "Has trencat el codi en {n} intents! Ben fet, trencacodis!",
+   "Trencat! {n} intents - impressionant!"
+  ],
+  "out_of_guesses": "No queden intents. El codi era {code}. Torna-ho a provar - digues joc nou.",
+  "gave_up": "El codi era {code}. Més sort la propera vegada!",
+  "say_colours": "Digues {pegs} colors en ordre, per exemple vermell, blau, verd, groc.",
+  "wrong_count": "He sentit {got} colors, però el codi en té {pegs}. Digues-los tots {pegs} en ordre.",
+  "not_in_game": "{colour} no és en aquest joc. Els colors són {colours}.",
+  "colours_are": "Els colors són {colours}.",
+  "no_guesses": "Encara no hi ha intents.",
+  "history_line": "Intent {n}: {code} - {feedback}",
+  "help_break": "Digues {pegs} colors en ordre per endevinar el meu codi. Els colors són {colours}. També pots preguntar quants intents queden, què has provat, o dir em rendeixo.",
+  "help_make": "Estic endevinant el teu codi de {pegs} colors. Respon cada intent amb dos nombres: al seu lloc, i color correcte al lloc equivocat. Digues tots bé quan el tingui, o desfés si has respost malament.",
+  "my_guess": "Intent {n}: {code}?",
+  "ask_again": "El meu intent és {code}. Quants al seu lloc, i quants colors correctes al lloc equivocat?",
+  "answer_how": "Digues-me dos nombres: quants al seu lloc, i quants colors correctes al lloc equivocat. Per exemple: un i dos, o cap.",
+  "cannot_be": "Això no pot ser - el codi només té {pegs} colors. Torna-ho a provar.",
+  "i_cracked": [
+   "He trencat el teu codi en {n} intents!",
+   "El tinc! {n} intents - el teu codi està trencat."
+  ],
+  "i_give_up": "M'he quedat sense intents - el teu codi m'ha guanyat! Ben fet.",
+  "no_code_fits": "Mmm, cap codi no encaixa amb totes les teves respostes. Alguna deu estar malament - digues desfés per retirar l'última.",
+  "undone": "La teva última resposta s'ha retirat.",
+  "nothing_to_undo": "Encara no hi ha res a retirar."
+ },
+ "panel": {
+  "left": "Intents restants",
+  "colours": "Colors",
+  "right_place": "al seu lloc",
+  "wrong_place": "color correcte, lloc equivocat",
+  "won_break": "Trencat!",
+  "lost_break": "El codi ha guanyat",
+  "won_make": "El teu codi ha resistit!",
+  "lost_make": "L'Emkay l'ha trencat!",
+  "mode_break": "Tu endevines el codi de l'Emkay",
+  "mode_make": "L'Emkay endevina el teu codi"
+ },
+ "store": {
+  "name": "Trencacodis",
+  "description": "Trenca un codi secret de colors amb la veu: digues quatre colors, i l'Emkay diu quants són al seu lloc i quants són un color correcte al lloc equivocat. O deixa que l'Emkay trenqui el teu codi. Partides fàcils i difícils, amb el tauler a la pantalla. Digues \"juga a Trencacodis\".",
+  "examples": [
+   "juga a Trencacodis",
+   "vermell, blau, verd, groc",
+   "juga a Trencacodis, tu endevines",
+   "dos i un",
+   "juga a un Trencacodis fàcil",
+   "què he provat",
+   "em rendeixo",
+   "deixa de jugar"
+  ]
+ },
+ "cp": {
+  "title": "Trencacodis",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "mode": "Qui endevina",
+  "guesses": "Intents"
+ }
+}

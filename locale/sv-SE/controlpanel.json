@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Kodknäckare",
+ "codebreaker.game": "Spelet",
+ "codebreaker.none": "Inget sparat spel – säg spela för att starta ett.",
+ "codebreaker.playing": "Spelet pågår nu.",
+ "codebreaker.play": "Spela på enheten",
+ "codebreaker.started": "Det startar på enheten.",
+ "codebreaker.reset": "Börja om",
+ "codebreaker.was_reset": "Det sparade spelet är borta.",
+ "codebreaker.confirm_reset": "Släng det sparade spelet?",
+ "codebreaker.stop": "Stoppa spelet",
+ "codebreaker.settings": "Inställningar",
+ "codebreaker.pictures": "Visa bilder",
+ "codebreaker.layout": "Skärmens riktning",
+ "codebreaker.layout_auto": "Som skärmen står",
+ "codebreaker.layout_portrait": "Stående",
+ "codebreaker.layout_landscape": "Liggande",
+ "codebreaker.mode": "Vem gissar",
+ "codebreaker.guesses": "Gissningar",
+ "codebreaker.intro": "Knäck en hemlig färgkod med rösten: säg fyra färger, så berättar Emkay hur många som är på rätt plats och hur många som är en rätt färg på fel plats. Eller låt Emkay knäcka din kod. Lätta och svåra spel, med brädet på skärmen. Säg \"spela Kodknäckare\"."
+}

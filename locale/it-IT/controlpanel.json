@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Scassacodici",
+ "codebreaker.game": "La partita",
+ "codebreaker.none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+ "codebreaker.playing": "La partita è in corso.",
+ "codebreaker.play": "Gioca sul dispositivo",
+ "codebreaker.started": "Parte sul dispositivo.",
+ "codebreaker.reset": "Ricomincia",
+ "codebreaker.was_reset": "La partita salvata è stata eliminata.",
+ "codebreaker.confirm_reset": "Eliminare la partita salvata?",
+ "codebreaker.stop": "Ferma la partita",
+ "codebreaker.settings": "Impostazioni",
+ "codebreaker.pictures": "Mostra immagini",
+ "codebreaker.layout": "Orientamento dello schermo",
+ "codebreaker.layout_auto": "Come sta lo schermo",
+ "codebreaker.layout_portrait": "Verticale",
+ "codebreaker.layout_landscape": "Orizzontale",
+ "codebreaker.mode": "Chi indovina",
+ "codebreaker.guesses": "Tentativi",
+ "codebreaker.intro": "Scassa un codice segreto di colori con la voce: di' quattro colori, ed Emkay dice quanti sono al posto giusto e quanti sono un colore giusto al posto sbagliato. Oppure lascia che Emkay scassi il tuo codice. Partite facili e difficili, con il tabellone sullo schermo. Di' \"gioca a Scassacodici\"."
+}

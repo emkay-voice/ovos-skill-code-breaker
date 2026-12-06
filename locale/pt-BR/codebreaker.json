@@ -1,0 +1,239 @@
+{
+ "title": "Quebra-código",
+ "names": [
+  "quebra código",
+  "quebra-código",
+  "quebra codigo",
+  "o jogo do código",
+  "o código de cores",
+  "quebre o código",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "vermelho",
+   "vermelha"
+  ],
+  "blue": [
+   "azul"
+  ],
+  "green": [
+   "verde"
+  ],
+  "yellow": [
+   "amarelo",
+   "amarela"
+  ],
+  "purple": [
+   "roxo",
+   "roxa",
+   "violeta",
+   "lilás"
+  ],
+  "orange": [
+   "laranja"
+  ],
+  "pink": [
+   "rosa"
+  ],
+  "white": [
+   "branco",
+   "branca"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "zero",
+   "nenhum",
+   "nenhuma",
+   "nada"
+  ],
+  "1": [
+   "um",
+   "uma"
+  ],
+  "2": [
+   "dois",
+   "duas"
+  ],
+  "3": [
+   "três",
+   "tres"
+  ],
+  "4": [
+   "quatro"
+  ],
+  "5": [
+   "cinco"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças",
+   "simples"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "you_guess": [
+  "você adivinha",
+  "voce adivinha",
+  "adivinhe meu código",
+  "emkay adivinha",
+  "eu faço o código",
+  "eu penso num código",
+  "você quebra"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu faço",
+  "regras"
+ ],
+ "history": [
+  "o que eu tentei",
+  "minhas tentativas",
+  "as tentativas",
+  "repita as tentativas",
+  "o que você tentou"
+ ],
+ "colours_q": [
+  "quais cores",
+  "as cores",
+  "quais são as cores"
+ ],
+ "left_q": [
+  "quantas tentativas",
+  "tentativas restantes",
+  "quantas vezes"
+ ],
+ "give_up": [
+  "eu desisto",
+  "desistir",
+  "diga o código",
+  "qual é o código",
+  "mostre o código"
+ ],
+ "undo": [
+  "desfazer",
+  "volta atrás",
+  "isso estava errado",
+  "resposta errada",
+  "eu errei"
+ ],
+ "all_right": [
+  "todos certos",
+  "todos",
+  "você acertou",
+  "quebrado",
+  "é esse",
+  "certo",
+  "todos no lugar certo"
+ ],
+ "none_right": [
+  "nenhum",
+  "nenhuma",
+  "nada"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "pare o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do começo",
+  "novo jogo",
+  "um código novo"
+ ],
+ "say": {
+  "intro": "Bem-vindo ao Quebra-código!",
+  "welcome_back": "Bem-vindo de volta ao Quebra-código.",
+  "bye": "O jogo está salvo. Diga jogar Quebra-código para continuar.",
+  "list": "{items} e {last}",
+  "rules_break": "Escondi um código de {pegs} cores, entre {colours}. Uma cor pode se repetir. Adivinhe dizendo {pegs} cores em ordem. Eu digo quantas estão no lugar certo e quantas outras são uma cor certa no lugar errado. Você tem {max} tentativas.",
+  "rules_make": "Pense num código de {pegs} cores, entre {colours}, e eu vou quebrá-lo. As cores podem se repetir. Para cada tentativa minha, diga dois números: quantas estão no lugar certo e quantas outras são uma cor certa no lugar errado. Por exemplo: dois e um.",
+  "status_break": "A tentativa {n} foi {code}: {feedback} Você tem mais {left} tentativas.",
+  "fb": "{right} no lugar certo, e {place} cor certa no lugar errado.",
+  "fb_none": "Nenhuma dessas cores está no código.",
+  "left": "Mais {left} tentativas.",
+  "cracked": [
+   "Você quebrou o código em {n} tentativas! Muito bem, quebra-código!",
+   "Quebrado! {n} tentativas - impressionante!"
+  ],
+  "out_of_guesses": "Acabaram as tentativas. O código era {code}. Tente de novo - diga novo jogo.",
+  "gave_up": "O código era {code}. Mais sorte na próxima!",
+  "say_colours": "Diga {pegs} cores em ordem, por exemplo vermelho, azul, verde, amarelo.",
+  "wrong_count": "Ouvi {got} cores, mas o código tem {pegs}. Diga todas as {pegs} em ordem.",
+  "not_in_game": "{colour} não está neste jogo. As cores são {colours}.",
+  "colours_are": "As cores são {colours}.",
+  "no_guesses": "Ainda não há tentativas.",
+  "history_line": "Tentativa {n}: {code} - {feedback}",
+  "help_break": "Diga {pegs} cores em ordem para adivinhar meu código. As cores são {colours}. Você também pode perguntar quantas tentativas restam, o que você tentou, ou dizer eu desisto.",
+  "help_make": "Estou adivinhando seu código de {pegs} cores. Responda cada tentativa com dois números: lugar certo, e cor certa no lugar errado. Diga todos certos quando eu acertar, ou desfazer se você respondeu errado.",
+  "my_guess": "Tentativa {n}: {code}?",
+  "ask_again": "Minha tentativa é {code}. Quantas no lugar certo, e quantas cores certas no lugar errado?",
+  "answer_how": "Diga dois números: quantas no lugar certo, e quantas cores certas no lugar errado. Por exemplo: um e dois, ou nenhuma.",
+  "cannot_be": "Isso não pode ser - o código só tem {pegs} cores. Tente de novo.",
+  "i_cracked": [
+   "Quebrei seu código em {n} tentativas!",
+   "Peguei! {n} tentativas - seu código foi quebrado."
+  ],
+  "i_give_up": "Acabaram minhas tentativas - seu código me venceu! Muito bem.",
+  "no_code_fits": "Hum, nenhum código combina com todas as suas respostas. Uma deve estar errada - diga desfazer para voltar a última.",
+  "undone": "Sua última resposta foi desfeita.",
+  "nothing_to_undo": "Ainda não há nada para desfazer."
+ },
+ "panel": {
+  "left": "Tentativas restantes",
+  "colours": "Cores",
+  "right_place": "lugar certo",
+  "wrong_place": "cor certa, lugar errado",
+  "won_break": "Quebrado!",
+  "lost_break": "O código venceu",
+  "won_make": "Seu código resistiu!",
+  "lost_make": "Emkay quebrou!",
+  "mode_break": "Você adivinha o código da Emkay",
+  "mode_make": "Emkay adivinha seu código"
+ },
+ "store": {
+  "name": "Quebra-código",
+  "description": "Quebre um código secreto de cores com a voz: diga quatro cores, e a Emkay diz quantas estão no lugar certo e quantas são uma cor certa no lugar errado. Ou deixe a Emkay quebrar o seu código. Jogos fáceis e difíceis, com o tabuleiro na tela. Diga \"jogar Quebra-código\".",
+  "examples": [
+   "jogar Quebra-código",
+   "vermelho, azul, verde, amarelo",
+   "jogar Quebra-código, você adivinha",
+   "dois e um",
+   "jogar um Quebra-código fácil",
+   "o que eu tentei",
+   "eu desisto",
+   "parar de jogar"
+  ]
+ },
+ "cp": {
+  "title": "Quebra-código",
+  "game": "O jogo",
+  "none": "Nenhum jogo salvo – diga jogar para começar um.",
+  "playing": "O jogo está em andamento.",
+  "play": "Jogar no aparelho",
+  "started": "Começa no aparelho.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo salvo foi apagado.",
+  "confirm_reset": "Apagar o jogo salvo?",
+  "stop": "Parar o jogo",
+  "settings": "Configurações",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação da tela",
+  "layout_auto": "Como a tela está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "mode": "Quem adivinha",
+  "guesses": "Tentativas"
+ }
+}

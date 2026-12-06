@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Kodeknækker",
+ "codebreaker.game": "Spillet",
+ "codebreaker.none": "Intet gemt spil – sig spil for at starte et.",
+ "codebreaker.playing": "Spillet er i gang nu.",
+ "codebreaker.play": "Spil på enheden",
+ "codebreaker.started": "Det starter på enheden.",
+ "codebreaker.reset": "Start forfra",
+ "codebreaker.was_reset": "Det gemte spil er væk.",
+ "codebreaker.confirm_reset": "Smid det gemte spil væk?",
+ "codebreaker.stop": "Stop spillet",
+ "codebreaker.settings": "Indstillinger",
+ "codebreaker.pictures": "Vis billeder",
+ "codebreaker.layout": "Skærmens retning",
+ "codebreaker.layout_auto": "Som skærmen står",
+ "codebreaker.layout_portrait": "Stående",
+ "codebreaker.layout_landscape": "Liggende",
+ "codebreaker.mode": "Hvem gætter",
+ "codebreaker.guesses": "Gæt",
+ "codebreaker.intro": "Knæk en hemmelig farvekode med stemmen: sig fire farver, og Emkay fortæller, hvor mange der er på rigtig plads, og hvor mange der er en rigtig farve på forkert plads. Eller lad Emkay knække din kode. Lette og svære spil, med brættet på skærmen. Sig \"spil Kodeknækker\"."
+}

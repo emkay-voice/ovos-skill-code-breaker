@@ -1,0 +1,96 @@
+{
+ "controlpanel": 1,
+ "id": "codebreaker",
+ "title": "codebreaker.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.codebreaker.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "codebreaker.intro"
+  },
+  {
+   "type": "status",
+   "heading": "codebreaker.game",
+   "query": "ovos.codebreaker.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "codebreaker.none",
+     "when": "!saved"
+    },
+    {
+     "text": "codebreaker.playing",
+     "when": "playing"
+    },
+    {
+     "label": "codebreaker.mode",
+     "value": "{mode}",
+     "when": "saved"
+    },
+    {
+     "label": "codebreaker.guesses",
+     "value": "{guesses}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "codebreaker.play",
+     "send": "ovos.codebreaker.start",
+     "done": "codebreaker.started",
+     "when": "!playing"
+    },
+    {
+     "label": "codebreaker.reset",
+     "send": "ovos.codebreaker.reset",
+     "done": "codebreaker.was_reset",
+     "when": "saved",
+     "confirm": "codebreaker.confirm_reset"
+    },
+    {
+     "label": "codebreaker.stop",
+     "send": "ovos.codebreaker.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "codebreaker.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "codebreaker.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "codebreaker.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "codebreaker.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "codebreaker.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "codebreaker.layout_landscape"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

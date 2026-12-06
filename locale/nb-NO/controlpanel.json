@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Kodeknekker",
+ "codebreaker.game": "Spillet",
+ "codebreaker.none": "Ingen lagret spill – si spill for å starte et.",
+ "codebreaker.playing": "Spillet er i gang nå.",
+ "codebreaker.play": "Spill på enheten",
+ "codebreaker.started": "Det starter på enheten.",
+ "codebreaker.reset": "Begynn på nytt",
+ "codebreaker.was_reset": "Det lagrede spillet er borte.",
+ "codebreaker.confirm_reset": "Kaste det lagrede spillet?",
+ "codebreaker.stop": "Stopp spillet",
+ "codebreaker.settings": "Innstillinger",
+ "codebreaker.pictures": "Vis bilder",
+ "codebreaker.layout": "Skjermretning",
+ "codebreaker.layout_auto": "Slik skjermen står",
+ "codebreaker.layout_portrait": "Stående",
+ "codebreaker.layout_landscape": "Liggende",
+ "codebreaker.mode": "Hvem gjetter",
+ "codebreaker.guesses": "Gjetninger",
+ "codebreaker.intro": "Knekk en hemmelig fargekode med stemmen: si fire farger, så forteller Emkay hvor mange som er på riktig plass og hvor mange som er en riktig farge på feil plass. Eller la Emkay knekke koden din. Lette og vanskelige spill, med brettet på skjermen. Si \"spill Kodeknekker\"."
+}

@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pip_spec": "ovos-skill-code-breaker",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Quebra-código",
+  "description": "Quebra um código secreto de cores com a voz: diz quatro cores, e a Emkay diz quantas estão no sítio certo e quantas são uma cor certa no sítio errado. Ou deixa a Emkay quebrar o teu código. Jogos fáceis e difíceis, com o tabuleiro no ecrã. Diz \"jogar Quebra-código\".",
+  "examples": [
+    "jogar Quebra-código",
+    "vermelho, azul, verde, amarelo",
+    "jogar Quebra-código, tu adivinhas",
+    "dois e um",
+    "jogar um Quebra-código fácil",
+    "o que é que eu tentei",
+    "desisto",
+    "parar de jogar"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png"
+}

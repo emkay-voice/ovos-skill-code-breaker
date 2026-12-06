@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Casse-code",
+ "codebreaker.game": "La partie",
+ "codebreaker.none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+ "codebreaker.playing": "La partie est en cours.",
+ "codebreaker.play": "Jouer sur l'appareil",
+ "codebreaker.started": "Elle démarre sur l'appareil.",
+ "codebreaker.reset": "Recommencer",
+ "codebreaker.was_reset": "La partie sauvegardée est supprimée.",
+ "codebreaker.confirm_reset": "Supprimer la partie sauvegardée ?",
+ "codebreaker.stop": "Arrêter la partie",
+ "codebreaker.settings": "Réglages",
+ "codebreaker.pictures": "Afficher les images",
+ "codebreaker.layout": "Orientation de l'écran",
+ "codebreaker.layout_auto": "Comme l'écran est posé",
+ "codebreaker.layout_portrait": "Portrait",
+ "codebreaker.layout_landscape": "Paysage",
+ "codebreaker.mode": "Qui devine",
+ "codebreaker.guesses": "Essais",
+ "codebreaker.intro": "Casse un code de couleurs secret à la voix : dis quatre couleurs, et Emkay dit combien sont à la bonne place et combien sont une bonne couleur à la mauvaise place. Ou laisse Emkay casser ton code. Parties faciles et difficiles, avec le plateau à l'écran. Dis \"joue à Casse-code\"."
+}

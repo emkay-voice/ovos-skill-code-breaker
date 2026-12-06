@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Rompecódigos",
+ "codebreaker.game": "A partida",
+ "codebreaker.none": "Non hai partida gardada – di xoga para comezar unha.",
+ "codebreaker.playing": "A partida está en curso.",
+ "codebreaker.play": "Xogar no dispositivo",
+ "codebreaker.started": "Comeza no dispositivo.",
+ "codebreaker.reset": "Comezar de novo",
+ "codebreaker.was_reset": "A partida gardada borrouse.",
+ "codebreaker.confirm_reset": "Borrar a partida gardada?",
+ "codebreaker.stop": "Parar a partida",
+ "codebreaker.settings": "Axustes",
+ "codebreaker.pictures": "Amosar imaxes",
+ "codebreaker.layout": "Orientación da pantalla",
+ "codebreaker.layout_auto": "Segundo a pantalla",
+ "codebreaker.layout_portrait": "Vertical",
+ "codebreaker.layout_landscape": "Horizontal",
+ "codebreaker.mode": "Quen adiviña",
+ "codebreaker.guesses": "Intentos",
+ "codebreaker.intro": "Rompe un código secreto de cores coa voz: di catro cores, e Emkay di cantas están no seu sitio e cantas son unha cor correcta no sitio equivocado. Ou deixa que Emkay rompa o teu código. Partidas fáciles e difíciles, co taboleiro na pantalla. Di \"xoga a Rompecódigos\"."
+}

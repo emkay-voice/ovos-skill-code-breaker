@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pip_spec": "ovos-skill-code-breaker",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Scassacodici",
+  "description": "Scassa un codice segreto di colori con la voce: di' quattro colori, ed Emkay dice quanti sono al posto giusto e quanti sono un colore giusto al posto sbagliato. Oppure lascia che Emkay scassi il tuo codice. Partite facili e difficili, con il tabellone sullo schermo. Di' \"gioca a Scassacodici\".",
+  "examples": [
+    "gioca a Scassacodici",
+    "rosso, blu, verde, giallo",
+    "gioca a Scassacodici, indovini tu",
+    "due e uno",
+    "gioca a uno Scassacodici facile",
+    "cosa ho provato",
+    "mi arrendo",
+    "smetti di giocare"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png"
+}

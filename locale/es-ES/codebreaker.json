@@ -1,0 +1,242 @@
+{
+ "title": "Rompecódigos",
+ "names": [
+  "rompecódigos",
+  "rompecodigos",
+  "rompe códigos",
+  "el juego del código",
+  "el código de colores",
+  "descifra el código",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "rojo",
+   "roja",
+   "rojos"
+  ],
+  "blue": [
+   "azul",
+   "azules"
+  ],
+  "green": [
+   "verde",
+   "verdes"
+  ],
+  "yellow": [
+   "amarillo",
+   "amarilla"
+  ],
+  "purple": [
+   "morado",
+   "morada",
+   "violeta",
+   "lila"
+  ],
+  "orange": [
+   "naranja"
+  ],
+  "pink": [
+   "rosa"
+  ],
+  "white": [
+   "blanco",
+   "blanca"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "cero",
+   "ninguno",
+   "ninguna",
+   "nada"
+  ],
+  "1": [
+   "uno",
+   "una",
+   "un"
+  ],
+  "2": [
+   "dos"
+  ],
+  "3": [
+   "tres"
+  ],
+  "4": [
+   "cuatro"
+  ],
+  "5": [
+   "cinco"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para niños",
+   "sencillo"
+  ],
+  "hard": [
+   "difícil",
+   "dificil",
+   "duro"
+  ]
+ },
+ "you_guess": [
+  "tú adivinas",
+  "tu adivinas",
+  "adivina mi código",
+  "emkay adivina",
+  "yo hago el código",
+  "yo pienso un código",
+  "tú descifras"
+ ],
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que hacer",
+  "reglas"
+ ],
+ "history": [
+  "qué he probado",
+  "mis intentos",
+  "los intentos",
+  "repite los intentos",
+  "qué has probado"
+ ],
+ "colours_q": [
+  "qué colores",
+  "los colores",
+  "cuáles son los colores"
+ ],
+ "left_q": [
+  "cuántos intentos",
+  "intentos que quedan",
+  "cuántas veces"
+ ],
+ "give_up": [
+  "me rindo",
+  "rendirse",
+  "dime el código",
+  "cuál es el código",
+  "enseña el código"
+ ],
+ "undo": [
+  "deshacer",
+  "retíralo",
+  "eso estaba mal",
+  "respuesta equivocada",
+  "me equivoqué"
+ ],
+ "all_right": [
+  "todos bien",
+  "todos",
+  "lo tienes",
+  "descifrado",
+  "es ese",
+  "correcto",
+  "todos en su sitio"
+ ],
+ "none_right": [
+  "ninguno",
+  "ninguna",
+  "nada"
+ ],
+ "quit": [
+  "deja de jugar",
+  "sal del juego",
+  "quiero parar",
+  "pausa el juego",
+  "para el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "juego nuevo",
+  "un código nuevo"
+ ],
+ "say": {
+  "intro": "¡Bienvenido a Rompecódigos!",
+  "welcome_back": "Bienvenido de nuevo a Rompecódigos.",
+  "bye": "La partida está guardada. Di juega a Rompecódigos para seguir.",
+  "list": "{items} y {last}",
+  "rules_break": "He escondido un código de {pegs} colores, entre {colours}. Un color puede repetirse. Adivínalo diciendo {pegs} colores en orden. Te digo cuántos están en su sitio y cuántos más son un color correcto en el sitio equivocado. Tienes {max} intentos.",
+  "rules_make": "Piensa un código de {pegs} colores, entre {colours}, y yo lo descifraré. Los colores pueden repetirse. Para cada intento mío, dime dos números: cuántos están en su sitio y cuántos más son un color correcto en el sitio equivocado. Por ejemplo: dos y uno.",
+  "status_break": "El intento {n} fue {code}: {feedback} Te quedan {left} intentos.",
+  "fb": "{right} en su sitio, y {place} color correcto en el sitio equivocado.",
+  "fb_none": "Ninguno de esos colores está en el código.",
+  "left": "Quedan {left} intentos.",
+  "cracked": [
+   "¡Has descifrado el código en {n} intentos! ¡Bien hecho, rompecódigos!",
+   "¡Descifrado! {n} intentos - ¡impresionante!"
+  ],
+  "out_of_guesses": "No quedan intentos. El código era {code}. Inténtalo otra vez - di juego nuevo.",
+  "gave_up": "El código era {code}. ¡Más suerte la próxima vez!",
+  "say_colours": "Di {pegs} colores en orden, por ejemplo rojo, azul, verde, amarillo.",
+  "wrong_count": "He oído {got} colores, pero el código tiene {pegs}. Di los {pegs} en orden.",
+  "not_in_game": "{colour} no está en este juego. Los colores son {colours}.",
+  "colours_are": "Los colores son {colours}.",
+  "no_guesses": "Todavía no hay intentos.",
+  "history_line": "Intento {n}: {code} - {feedback}",
+  "help_break": "Di {pegs} colores en orden para adivinar mi código. Los colores son {colours}. También puedes preguntar cuántos intentos quedan, qué has probado, o decir me rindo.",
+  "help_make": "Estoy adivinando tu código de {pegs} colores. Responde a cada intento con dos números: en su sitio, y color correcto en el sitio equivocado. Di todos bien cuando lo tenga, o deshacer si respondiste mal.",
+  "my_guess": "Intento {n}: ¿{code}?",
+  "ask_again": "Mi intento es {code}. ¿Cuántos en su sitio, y cuántos colores correctos en el sitio equivocado?",
+  "answer_how": "Dime dos números: cuántos en su sitio, y cuántos colores correctos en el sitio equivocado. Por ejemplo: uno y dos, o ninguno.",
+  "cannot_be": "Eso no puede ser - el código solo tiene {pegs} colores. Inténtalo otra vez.",
+  "i_cracked": [
+   "¡He descifrado tu código en {n} intentos!",
+   "¡Lo tengo! {n} intentos - tu código está descifrado."
+  ],
+  "i_give_up": "Me he quedado sin intentos - ¡tu código me ha ganado! Bien hecho.",
+  "no_code_fits": "Mmm, ningún código encaja con todas tus respuestas. Alguna debe de estar mal - di deshacer para retirar la última.",
+  "undone": "Tu última respuesta está retirada.",
+  "nothing_to_undo": "Todavía no hay nada que retirar."
+ },
+ "panel": {
+  "left": "Intentos restantes",
+  "colours": "Colores",
+  "right_place": "en su sitio",
+  "wrong_place": "color correcto, sitio equivocado",
+  "won_break": "¡Descifrado!",
+  "lost_break": "El código ganó",
+  "won_make": "¡Tu código resistió!",
+  "lost_make": "¡Emkay lo descifró!",
+  "mode_break": "Tú adivinas el código de Emkay",
+  "mode_make": "Emkay adivina tu código"
+ },
+ "store": {
+  "name": "Rompecódigos",
+  "description": "Descifra un código de colores secreto con la voz: di cuatro colores, y Emkay dice cuántos están en su sitio y cuántos son un color correcto en el sitio equivocado. O deja que Emkay descifre tu código. Partidas fáciles y difíciles, con el tablero en la pantalla. Di \"juega a Rompecódigos\".",
+  "examples": [
+   "juega a Rompecódigos",
+   "rojo, azul, verde, amarillo",
+   "juega a Rompecódigos, tú adivinas",
+   "dos y uno",
+   "juega a un Rompecódigos fácil",
+   "qué he probado",
+   "me rindo",
+   "deja de jugar"
+  ]
+ },
+ "cp": {
+  "title": "Rompecódigos",
+  "game": "La partida",
+  "none": "No hay partida guardada – di juega para empezar una.",
+  "playing": "La partida está en curso.",
+  "play": "Jugar en el dispositivo",
+  "started": "Empieza en el dispositivo.",
+  "reset": "Empezar de nuevo",
+  "was_reset": "La partida guardada se ha borrado.",
+  "confirm_reset": "¿Borrar la partida guardada?",
+  "stop": "Parar la partida",
+  "settings": "Ajustes",
+  "pictures": "Mostrar imágenes",
+  "layout": "Orientación de la pantalla",
+  "layout_auto": "Según la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "mode": "Quién adivina",
+  "guesses": "Intentos"
+ }
+}

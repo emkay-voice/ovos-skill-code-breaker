@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Codeknacker",
+ "codebreaker.game": "Das Spiel",
+ "codebreaker.none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+ "codebreaker.playing": "Das Spiel läuft gerade.",
+ "codebreaker.play": "Auf dem Gerät spielen",
+ "codebreaker.started": "Es startet auf dem Gerät.",
+ "codebreaker.reset": "Neu anfangen",
+ "codebreaker.was_reset": "Das gespeicherte Spiel ist weg.",
+ "codebreaker.confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+ "codebreaker.stop": "Spiel beenden",
+ "codebreaker.settings": "Einstellungen",
+ "codebreaker.pictures": "Bilder zeigen",
+ "codebreaker.layout": "Bildschirmausrichtung",
+ "codebreaker.layout_auto": "Wie der Bildschirm steht",
+ "codebreaker.layout_portrait": "Hochformat",
+ "codebreaker.layout_landscape": "Querformat",
+ "codebreaker.mode": "Wer rät",
+ "codebreaker.guesses": "Versuche",
+ "codebreaker.intro": "Knacke einen geheimen Farbcode per Stimme: Sag vier Farben, und Emkay sagt, wie viele am richtigen Platz sind und wie viele eine richtige Farbe am falschen Platz. Oder lass Emkay deinen Code knacken. Leichte und schwere Spiele, mit dem Brett auf dem Bildschirm. Sag \"spiele Codeknacker\"."
+}

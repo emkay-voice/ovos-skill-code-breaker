@@ -1,0 +1,241 @@
+{
+ "title": "Code Breaker",
+ "names": [
+  "code breaker",
+  "codebreaker",
+  "the code game",
+  "the colour code game",
+  "the color code game",
+  "crack the code"
+ ],
+ "colours": {
+  "red": [
+   "red"
+  ],
+  "blue": [
+   "blue"
+  ],
+  "green": [
+   "green"
+  ],
+  "yellow": [
+   "yellow"
+  ],
+  "purple": [
+   "purple",
+   "violet",
+   "lilac"
+  ],
+  "orange": [
+   "orange"
+  ],
+  "pink": [
+   "pink"
+  ],
+  "white": [
+   "white"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "zero",
+   "none",
+   "nothing",
+   "nil"
+  ],
+  "1": [
+   "one"
+  ],
+  "2": [
+   "two"
+  ],
+  "3": [
+   "three"
+  ],
+  "4": [
+   "four"
+  ],
+  "5": [
+   "five"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids",
+   "simple"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard",
+   "tricky"
+  ]
+ },
+ "you_guess": [
+  "you guess",
+  "you crack",
+  "you break",
+  "emkay guesses",
+  "you try to guess",
+  "guess my code",
+  "i make the code",
+  "i hide the code",
+  "i think of a code"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i do",
+  "rules"
+ ],
+ "history": [
+  "what have i guessed",
+  "what did i guess",
+  "my guesses",
+  "the guesses",
+  "repeat the guesses",
+  "what have you guessed"
+ ],
+ "colours_q": [
+  "which colours",
+  "which colors",
+  "what colours",
+  "what colors",
+  "the colours",
+  "the colors"
+ ],
+ "left_q": [
+  "how many guesses",
+  "guesses left",
+  "how many tries"
+ ],
+ "give_up": [
+  "i give up",
+  "give up",
+  "tell me the code",
+  "what is the code",
+  "show the code"
+ ],
+ "undo": [
+  "undo",
+  "take it back",
+  "that was wrong",
+  "wrong answer",
+  "i made a mistake"
+ ],
+ "all_right": [
+  "all right",
+  "all of them",
+  "you got it",
+  "you cracked it",
+  "that's it",
+  "that is it",
+  "correct",
+  "all in the right place"
+ ],
+ "none_right": [
+  "none",
+  "nothing",
+  "no right",
+  "none of them"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game",
+  "a new code"
+ ],
+ "say": {
+  "intro": "Welcome to Code Breaker!",
+  "welcome_back": "Welcome back to Code Breaker.",
+  "bye": "The game is saved. Say play Code Breaker to go on.",
+  "list": "{items} and {last}",
+  "rules_break": "I have hidden a code of {pegs} colours, from {colours}. A colour can come more than once. Guess it by saying {pegs} colours in order. I tell you how many are in the right place, and how many more are a right colour in the wrong place. You have {max} guesses.",
+  "rules_make": "Think of a code of {pegs} colours, from {colours}, and I will crack it. Colours can repeat. For each of my guesses, tell me two numbers: how many are in the right place, and how many more are a right colour in the wrong place. For example: two and one.",
+  "status_break": "Guess {n} was {code}: {feedback} You have {left} guesses left.",
+  "fb": "{right} in the right place, and {place} right colour in the wrong place.",
+  "fb_none": "None of those colours is in the code.",
+  "left": "{left} guesses left.",
+  "cracked": [
+   "You cracked the code in {n} guesses! Well done, code breaker!",
+   "Cracked it! {n} guesses - impressive!"
+  ],
+  "out_of_guesses": "No more guesses. The code was {code}. Try again - say new game.",
+  "gave_up": "The code was {code}. Better luck next time!",
+  "say_colours": "Say {pegs} colours in order, for example red, blue, green, yellow.",
+  "wrong_count": "I heard {got} colours, but the code has {pegs}. Say all {pegs} in order.",
+  "not_in_game": "{colour} is not in this game. The colours are {colours}.",
+  "colours_are": "The colours are {colours}.",
+  "no_guesses": "No guesses yet.",
+  "history_line": "Guess {n}: {code} - {feedback}",
+  "help_break": "Say {pegs} colours in order to guess my code. The colours are {colours}. You can also ask how many guesses are left, what you have guessed, or say I give up.",
+  "help_make": "I am guessing your code of {pegs} colours. Answer each guess with two numbers: right place, and right colour in the wrong place. Say all right when I have it, or undo if you answered wrong.",
+  "my_guess": "Guess {n}: {code}?",
+  "ask_again": "My guess is {code}. How many in the right place, and how many right colours in the wrong place?",
+  "answer_how": "Tell me two numbers: how many in the right place, and how many right colours in the wrong place. For example: one and two, or none.",
+  "cannot_be": "That cannot be - there are only {pegs} colours in the code. Try again.",
+  "i_cracked": [
+   "I cracked your code in {n} guesses!",
+   "Got it! {n} guesses - your code is broken."
+  ],
+  "i_give_up": "I am out of guesses - your code beat me! Well done.",
+  "no_code_fits": "Hmm, no code fits all your answers. One of them must be wrong - say undo to take the last one back.",
+  "undone": "Your last answer is taken back.",
+  "nothing_to_undo": "There is nothing to take back yet."
+ },
+ "panel": {
+  "left": "Guesses left",
+  "colours": "Colours",
+  "right_place": "right place",
+  "wrong_place": "right colour, wrong place",
+  "won_break": "Cracked!",
+  "lost_break": "The code won",
+  "won_make": "Your code held!",
+  "lost_make": "Emkay cracked it!",
+  "mode_break": "You guess Emkay's code",
+  "mode_make": "Emkay guesses your code"
+ },
+ "store": {
+  "name": "Code Breaker",
+  "description": "Crack a secret colour code by voice: say four colours, and Emkay tells how many are in the right place and how many are a right colour in the wrong place. Or let Emkay crack your code. Easy and hard games, with the board on the screen. Say \"play Code Breaker\".",
+  "examples": [
+   "play Code Breaker",
+   "red, blue, green, yellow",
+   "play Code Breaker, you guess",
+   "two and one",
+   "play an easy Code Breaker",
+   "what have I guessed",
+   "I give up",
+   "stop playing"
+  ]
+ },
+ "cp": {
+  "title": "Code Breaker",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw the saved game away?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Standing (portrait)",
+  "layout_landscape": "Lying (landscape)",
+  "mode": "Who guesses",
+  "guesses": "Guesses"
+ }
+}

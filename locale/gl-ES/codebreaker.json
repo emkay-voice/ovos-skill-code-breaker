@@ -1,0 +1,236 @@
+{
+ "title": "Rompecódigos",
+ "names": [
+  "rompecódigos",
+  "rompecodigos",
+  "rompe códigos",
+  "o xogo do código",
+  "o código de cores",
+  "rompe o código",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "vermello",
+   "vermella"
+  ],
+  "blue": [
+   "azul"
+  ],
+  "green": [
+   "verde"
+  ],
+  "yellow": [
+   "amarelo",
+   "amarela"
+  ],
+  "purple": [
+   "morado",
+   "morada",
+   "violeta"
+  ],
+  "orange": [
+   "laranxa"
+  ],
+  "pink": [
+   "rosa"
+  ],
+  "white": [
+   "branco",
+   "branca"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "cero",
+   "ningún",
+   "ningunha",
+   "nada"
+  ],
+  "1": [
+   "un",
+   "unha"
+  ],
+  "2": [
+   "dous",
+   "dúas"
+  ],
+  "3": [
+   "tres"
+  ],
+  "4": [
+   "catro"
+  ],
+  "5": [
+   "cinco"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para nenos",
+   "sinxelo"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "you_guess": [
+  "ti adiviñas",
+  "adiviña o meu código",
+  "emkay adiviña",
+  "eu fago o código",
+  "eu penso un código",
+  "ti rompes"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que facer",
+  "regras"
+ ],
+ "history": [
+  "que probei",
+  "os meus intentos",
+  "os intentos",
+  "repite os intentos",
+  "que probaches"
+ ],
+ "colours_q": [
+  "que cores",
+  "as cores",
+  "cales son as cores"
+ ],
+ "left_q": [
+  "cantos intentos",
+  "intentos que quedan",
+  "cantas veces"
+ ],
+ "give_up": [
+  "rendome",
+  "renderse",
+  "dime o código",
+  "cal é o código",
+  "amosa o código"
+ ],
+ "undo": [
+  "desfacer",
+  "retírao",
+  "iso estaba mal",
+  "resposta equivocada",
+  "equivoqueime"
+ ],
+ "all_right": [
+  "todos ben",
+  "todos",
+  "acertaches",
+  "rompido",
+  "é ese",
+  "correcto",
+  "todos no seu sitio"
+ ],
+ "none_right": [
+  "ningún",
+  "ningunha",
+  "nada"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo",
+  "un código novo"
+ ],
+ "say": {
+  "intro": "Benvido a Rompecódigos!",
+  "welcome_back": "Benvido de novo a Rompecódigos.",
+  "bye": "A partida está gardada. Di xoga a Rompecódigos para continuar.",
+  "list": "{items} e {last}",
+  "rules_break": "Agochei un código de {pegs} cores, entre {colours}. Unha cor pode repetirse. Adivíñao dicindo {pegs} cores en orde. Dígoche cantas están no seu sitio e cantas máis son unha cor correcta no sitio equivocado. Tes {max} intentos.",
+  "rules_make": "Pensa un código de {pegs} cores, entre {colours}, e eu rompereino. As cores poden repetirse. Para cada intento meu, dime dous números: cantas están no seu sitio e cantas máis son unha cor correcta no sitio equivocado. Por exemplo: dous e un.",
+  "status_break": "O intento {n} foi {code}: {feedback} Quédanche {left} intentos.",
+  "fb": "{right} no seu sitio, e {place} cor correcta no sitio equivocado.",
+  "fb_none": "Ningunha desas cores está no código.",
+  "left": "Quedan {left} intentos.",
+  "cracked": [
+   "Rompiches o código en {n} intentos! Ben feito, rompecódigos!",
+   "Rompido! {n} intentos - impresionante!"
+  ],
+  "out_of_guesses": "Non quedan intentos. O código era {code}. Ténteo outra vez - di xogo novo.",
+  "gave_up": "O código era {code}. Máis sorte a próxima vez!",
+  "say_colours": "Di {pegs} cores en orde, por exemplo vermello, azul, verde, amarelo.",
+  "wrong_count": "Oín {got} cores, pero o código ten {pegs}. Di as {pegs} en orde.",
+  "not_in_game": "{colour} non está neste xogo. As cores son {colours}.",
+  "colours_are": "As cores son {colours}.",
+  "no_guesses": "Aínda non hai intentos.",
+  "history_line": "Intento {n}: {code} - {feedback}",
+  "help_break": "Di {pegs} cores en orde para adiviñar o meu código. As cores son {colours}. Tamén podes preguntar cantos intentos quedan, que probaches, ou dicir rendome.",
+  "help_make": "Estou adiviñando o teu código de {pegs} cores. Responde cada intento con dous números: no seu sitio, e cor correcta no sitio equivocado. Di todos ben cando o teña, ou desfacer se respondiches mal.",
+  "my_guess": "Intento {n}: {code}?",
+  "ask_again": "O meu intento é {code}. Cantas no seu sitio, e cantas cores correctas no sitio equivocado?",
+  "answer_how": "Dime dous números: cantas no seu sitio, e cantas cores correctas no sitio equivocado. Por exemplo: un e dous, ou ningunha.",
+  "cannot_be": "Iso non pode ser - o código só ten {pegs} cores. Téntao outra vez.",
+  "i_cracked": [
+   "Rompín o teu código en {n} intentos!",
+   "Téñoo! {n} intentos - o teu código está rompido."
+  ],
+  "i_give_up": "Quedei sen intentos - o teu código gañoume! Ben feito.",
+  "no_code_fits": "Mmm, ningún código encaixa con todas as túas respostas. Algunha debe estar mal - di desfacer para retirar a última.",
+  "undone": "A túa última resposta está retirada.",
+  "nothing_to_undo": "Aínda non hai nada que retirar."
+ },
+ "panel": {
+  "left": "Intentos restantes",
+  "colours": "Cores",
+  "right_place": "no seu sitio",
+  "wrong_place": "cor correcta, sitio equivocado",
+  "won_break": "Rompido!",
+  "lost_break": "O código gañou",
+  "won_make": "O teu código resistiu!",
+  "lost_make": "Emkay rompeuno!",
+  "mode_break": "Ti adiviñas o código de Emkay",
+  "mode_make": "Emkay adiviña o teu código"
+ },
+ "store": {
+  "name": "Rompecódigos",
+  "description": "Rompe un código secreto de cores coa voz: di catro cores, e Emkay di cantas están no seu sitio e cantas son unha cor correcta no sitio equivocado. Ou deixa que Emkay rompa o teu código. Partidas fáciles e difíciles, co taboleiro na pantalla. Di \"xoga a Rompecódigos\".",
+  "examples": [
+   "xoga a Rompecódigos",
+   "vermello, azul, verde, amarelo",
+   "xoga a Rompecódigos, ti adiviñas",
+   "dous e un",
+   "xoga a un Rompecódigos fácil",
+   "que probei",
+   "rendome",
+   "deixa de xogar"
+  ]
+ },
+ "cp": {
+  "title": "Rompecódigos",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "mode": "Quen adiviña",
+  "guesses": "Intentos"
+ }
+}

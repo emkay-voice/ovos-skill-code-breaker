@@ -1,0 +1,244 @@
+{
+ "title": "Codeknacker",
+ "names": [
+  "codeknacker",
+  "code knacker",
+  "das codespiel",
+  "das farbcodespiel",
+  "knack den code",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "rot",
+   "rote",
+   "roten"
+  ],
+  "blue": [
+   "blau",
+   "blaue",
+   "blauen"
+  ],
+  "green": [
+   "grün",
+   "grüne",
+   "grünen"
+  ],
+  "yellow": [
+   "gelb",
+   "gelbe",
+   "gelben"
+  ],
+  "purple": [
+   "lila",
+   "violett"
+  ],
+  "orange": [
+   "orange"
+  ],
+  "pink": [
+   "rosa",
+   "pink"
+  ],
+  "white": [
+   "weiß",
+   "weiss",
+   "weiße",
+   "weisse"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "null",
+   "keine",
+   "keiner",
+   "nichts"
+  ],
+  "1": [
+   "eins",
+   "ein",
+   "eine",
+   "einer"
+  ],
+  "2": [
+   "zwei"
+  ],
+  "3": [
+   "drei"
+  ],
+  "4": [
+   "vier"
+  ],
+  "5": [
+   "fünf"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "leicht",
+   "einfach",
+   "für kinder"
+  ],
+  "hard": [
+   "schwer",
+   "schwierig"
+  ]
+ },
+ "you_guess": [
+  "du rätst",
+  "du errätst",
+  "rate meinen code",
+  "emkay rät",
+  "ich mache den code",
+  "ich denke mir einen code aus",
+  "du knackst"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was muss ich tun",
+  "regeln"
+ ],
+ "history": [
+  "was habe ich geraten",
+  "meine versuche",
+  "die versuche",
+  "wiederhole die versuche",
+  "was hast du geraten"
+ ],
+ "colours_q": [
+  "welche farben",
+  "die farben",
+  "was sind die farben"
+ ],
+ "left_q": [
+  "wie viele versuche",
+  "versuche übrig",
+  "wie oft noch"
+ ],
+ "give_up": [
+  "ich gebe auf",
+  "aufgeben",
+  "sag den code",
+  "was ist der code",
+  "zeig den code"
+ ],
+ "undo": [
+  "rückgängig",
+  "nimm es zurück",
+  "das war falsch",
+  "falsche antwort",
+  "ich habe mich geirrt"
+ ],
+ "all_right": [
+  "alle richtig",
+  "alle",
+  "du hast es",
+  "geknackt",
+  "das ist er",
+  "richtig",
+  "alle am richtigen platz"
+ ],
+ "none_right": [
+  "keine",
+  "nichts",
+  "keiner richtig"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel",
+  "ein neuer code"
+ ],
+ "say": {
+  "intro": "Willkommen bei Codeknacker!",
+  "welcome_back": "Willkommen zurück bei Codeknacker.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele Codeknacker, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "rules_break": "Ich habe einen Code aus {pegs} Farben versteckt, aus {colours}. Eine Farbe kann mehrmals vorkommen. Rate ihn, indem du {pegs} Farben der Reihe nach sagst. Ich sage dir, wie viele am richtigen Platz sind und wie viele weitere eine richtige Farbe am falschen Platz sind. Du hast {max} Versuche.",
+  "rules_make": "Denk dir einen Code aus {pegs} Farben aus, aus {colours}, und ich knacke ihn. Farben dürfen sich wiederholen. Sag mir zu jedem meiner Versuche zwei Zahlen: wie viele am richtigen Platz sind und wie viele weitere eine richtige Farbe am falschen Platz sind. Zum Beispiel: zwei und eins.",
+  "status_break": "Versuch {n} war {code}: {feedback} Du hast noch {left} Versuche.",
+  "fb": "{right} am richtigen Platz und {place} richtige Farbe am falschen Platz.",
+  "fb_none": "Keine dieser Farben ist im Code.",
+  "left": "Noch {left} Versuche.",
+  "cracked": [
+   "Du hast den Code in {n} Versuchen geknackt! Gut gemacht, Codeknacker!",
+   "Geknackt! {n} Versuche - beeindruckend!"
+  ],
+  "out_of_guesses": "Keine Versuche mehr. Der Code war {code}. Versuch es nochmal - sag neues Spiel.",
+  "gave_up": "Der Code war {code}. Mehr Glück beim nächsten Mal!",
+  "say_colours": "Sag {pegs} Farben der Reihe nach, zum Beispiel rot, blau, grün, gelb.",
+  "wrong_count": "Ich habe {got} Farben gehört, aber der Code hat {pegs}. Sag alle {pegs} der Reihe nach.",
+  "not_in_game": "{colour} ist in diesem Spiel nicht dabei. Die Farben sind {colours}.",
+  "colours_are": "Die Farben sind {colours}.",
+  "no_guesses": "Noch keine Versuche.",
+  "history_line": "Versuch {n}: {code} - {feedback}",
+  "help_break": "Sag {pegs} Farben der Reihe nach, um meinen Code zu raten. Die Farben sind {colours}. Du kannst auch fragen, wie viele Versuche übrig sind, was du geraten hast, oder sagen ich gebe auf.",
+  "help_make": "Ich rate deinen Code aus {pegs} Farben. Antworte auf jeden Versuch mit zwei Zahlen: richtiger Platz und richtige Farbe am falschen Platz. Sag alle richtig, wenn ich ihn habe, oder rückgängig, wenn du falsch geantwortet hast.",
+  "my_guess": "Versuch {n}: {code}?",
+  "ask_again": "Mein Versuch ist {code}. Wie viele am richtigen Platz, und wie viele richtige Farben am falschen Platz?",
+  "answer_how": "Sag zwei Zahlen: wie viele am richtigen Platz und wie viele richtige Farben am falschen Platz. Zum Beispiel: eins und zwei, oder keine.",
+  "cannot_be": "Das kann nicht sein - der Code hat nur {pegs} Farben. Versuch es nochmal.",
+  "i_cracked": [
+   "Ich habe deinen Code in {n} Versuchen geknackt!",
+   "Hab ihn! {n} Versuche - dein Code ist geknackt."
+  ],
+  "i_give_up": "Ich habe keine Versuche mehr - dein Code hat mich geschlagen! Gut gemacht.",
+  "no_code_fits": "Hm, kein Code passt zu all deinen Antworten. Eine muss falsch sein - sag rückgängig, um die letzte zurückzunehmen.",
+  "undone": "Deine letzte Antwort ist zurückgenommen.",
+  "nothing_to_undo": "Es gibt noch nichts zurückzunehmen."
+ },
+ "panel": {
+  "left": "Versuche übrig",
+  "colours": "Farben",
+  "right_place": "richtiger Platz",
+  "wrong_place": "richtige Farbe, falscher Platz",
+  "won_break": "Geknackt!",
+  "lost_break": "Der Code hat gewonnen",
+  "won_make": "Dein Code hat gehalten!",
+  "lost_make": "Emkay hat ihn geknackt!",
+  "mode_break": "Du rätst Emkays Code",
+  "mode_make": "Emkay rät deinen Code"
+ },
+ "store": {
+  "name": "Codeknacker",
+  "description": "Knacke einen geheimen Farbcode per Stimme: Sag vier Farben, und Emkay sagt, wie viele am richtigen Platz sind und wie viele eine richtige Farbe am falschen Platz. Oder lass Emkay deinen Code knacken. Leichte und schwere Spiele, mit dem Brett auf dem Bildschirm. Sag \"spiele Codeknacker\".",
+  "examples": [
+   "spiele Codeknacker",
+   "rot, blau, grün, gelb",
+   "spiele Codeknacker, du rätst",
+   "zwei und eins",
+   "spiele einen leichten Codeknacker",
+   "was habe ich geraten",
+   "ich gebe auf",
+   "hör auf zu spielen"
+  ]
+ },
+ "cp": {
+  "title": "Codeknacker",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "mode": "Wer rät",
+  "guesses": "Versuche"
+ }
+}

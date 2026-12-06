@@ -1,0 +1,233 @@
+{
+ "title": "Kode-hauslea",
+ "names": [
+  "kode hauslea",
+  "kode-hauslea",
+  "kodearen jokoa",
+  "kolore kodea",
+  "hautsi kodea",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "gorria",
+   "gorri"
+  ],
+  "blue": [
+   "urdina",
+   "urdin"
+  ],
+  "green": [
+   "berdea",
+   "berde"
+  ],
+  "yellow": [
+   "horia",
+   "hori"
+  ],
+  "purple": [
+   "morea",
+   "more"
+  ],
+  "orange": [
+   "laranja"
+  ],
+  "pink": [
+   "arrosa"
+  ],
+  "white": [
+   "zuria",
+   "zuri"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "zero",
+   "bat ere ez",
+   "batere ez",
+   "ezer"
+  ],
+  "1": [
+   "bat"
+  ],
+  "2": [
+   "bi"
+  ],
+  "3": [
+   "hiru"
+  ],
+  "4": [
+   "lau"
+  ],
+  "5": [
+   "bost"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "you_guess": [
+  "zuk asmatu",
+  "asmatu nire kodea",
+  "emkayk asmatzen du",
+  "nik egiten dut kodea",
+  "nik pentsatzen dut kode bat",
+  "zuk hautsi"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer egin behar dut",
+  "arauak"
+ ],
+ "history": [
+  "zer saiatu dut",
+  "nire saiakerak",
+  "saiakerak",
+  "errepikatu saiakerak",
+  "zer saiatu duzu"
+ ],
+ "colours_q": [
+  "zein kolore",
+  "koloreak",
+  "zeintzuk dira koloreak"
+ ],
+ "left_q": [
+  "zenbat saiakera",
+  "geratzen diren saiakerak",
+  "zenbat aldiz"
+ ],
+ "give_up": [
+  "amore ematen dut",
+  "amore eman",
+  "esan kodea",
+  "zein da kodea",
+  "erakutsi kodea"
+ ],
+ "undo": [
+  "desegin",
+  "atzera bota",
+  "hori gaizki zegoen",
+  "erantzun okerra",
+  "oker nengoen"
+ ],
+ "all_right": [
+  "denak ondo",
+  "denak",
+  "asmatu duzu",
+  "hautsita",
+  "hori da",
+  "zuzen",
+  "denak toki egokian"
+ ],
+ "none_right": [
+  "bat ere ez",
+  "ezer",
+  "batere ez"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria",
+  "kode berri bat"
+ ],
+ "say": {
+  "intro": "Ongi etorri Kode-haustera!",
+  "welcome_back": "Ongi etorri berriro Kode-haustera.",
+  "bye": "Jokoa gordeta dago. Esan jokatu Kode-hauslea jarraitzeko.",
+  "list": "{items} eta {last}",
+  "rules_break": "{pegs} koloreko kode bat ezkutatu dut, kolore hauetatik: {colours}. Kolore bat behin baino gehiagotan ager daiteke. Asmatu ezazu {pegs} kolore ordenan esanez. Esango dizut zenbat dauden toki egokian, eta zenbat diren kolore zuzena toki okerrean. {max} saiakera dituzu.",
+  "rules_make": "Pentsa {pegs} koloreko kode bat, kolore hauetatik: {colours}, eta nik hautsiko dut. Koloreak errepika daitezke. Nire saiakera bakoitzeko, esan bi zenbaki: zenbat dauden toki egokian, eta zenbat diren kolore zuzena toki okerrean. Adibidez: bi eta bat.",
+  "status_break": "{n}. saiakera {code} izan zen: {feedback} {left} saiakera geratzen zaizkizu.",
+  "fb": "{right} toki egokian, eta {place} kolore zuzena toki okerrean.",
+  "fb_none": "Kolore horietako bat ere ez dago kodean.",
+  "left": "{left} saiakera geratzen dira.",
+  "cracked": [
+   "Kodea hautsi duzu {n} saiakeratan! Bikain, kode-hauslea!",
+   "Hautsita! {n} saiakera - harrigarria!"
+  ],
+  "out_of_guesses": "Ez dago saiakera gehiago. Kodea {code} zen. Saiatu berriro - esan joko berria.",
+  "gave_up": "Kodea {code} zen. Zorte hobea hurrengoan!",
+  "say_colours": "Esan {pegs} kolore ordenan, adibidez gorria, urdina, berdea, horia.",
+  "wrong_count": "{got} kolore entzun ditut, baina kodeak {pegs} ditu. Esan {pegs}ak ordenan.",
+  "not_in_game": "{colour} ez dago joko honetan. Koloreak hauek dira: {colours}.",
+  "colours_are": "Koloreak hauek dira: {colours}.",
+  "no_guesses": "Oraindik ez dago saiakerarik.",
+  "history_line": "{n}. saiakera: {code} - {feedback}",
+  "help_break": "Esan {pegs} kolore ordenan nire kodea asmatzeko. Koloreak hauek dira: {colours}. Galde dezakezu zenbat saiakera geratzen diren, zer saiatu duzun, edo esan amore ematen dut.",
+  "help_make": "Zure {pegs} koloreko kodea asmatzen ari naiz. Erantzun saiakera bakoitzari bi zenbakirekin: toki egokian, eta kolore zuzena toki okerrean. Esan denak ondo asmatzen dudanean, edo desegin gaizki erantzun baduzu.",
+  "my_guess": "{n}. saiakera: {code}?",
+  "ask_again": "Nire saiakera {code} da. Zenbat toki egokian, eta zenbat kolore zuzen toki okerrean?",
+  "answer_how": "Esan bi zenbaki: zenbat toki egokian, eta zenbat kolore zuzen toki okerrean. Adibidez: bat eta bi, edo bat ere ez.",
+  "cannot_be": "Hori ezin da - kodeak {pegs} kolore baino ez ditu. Saiatu berriro.",
+  "i_cracked": [
+   "Zure kodea hautsi dut {n} saiakeratan!",
+   "Lortu dut! {n} saiakera - zure kodea hautsita dago."
+  ],
+  "i_give_up": "Saiakerarik gabe geratu naiz - zure kodeak irabazi dit! Bikain.",
+  "no_code_fits": "Hmm, ez dago zure erantzun guztiekin bat datorren koderik. Bat okerra izango da - esan desegin azkena kentzeko.",
+  "undone": "Zure azken erantzuna kendu da.",
+  "nothing_to_undo": "Oraindik ez dago ezer kentzeko."
+ },
+ "panel": {
+  "left": "Saiakerak",
+  "colours": "Koloreak",
+  "right_place": "toki egokia",
+  "wrong_place": "kolore zuzena, toki okerra",
+  "won_break": "Hautsita!",
+  "lost_break": "Kodeak irabazi du",
+  "won_make": "Zure kodeak eutsi dio!",
+  "lost_make": "Emkayk hautsi du!",
+  "mode_break": "Zuk asmatzen duzu Emkayren kodea",
+  "mode_make": "Emkayk asmatzen du zure kodea"
+ },
+ "store": {
+  "name": "Kode-hauslea",
+  "description": "Hautsi kolore-kode sekretu bat ahotsez: esan lau kolore, eta Emkayk esango dizu zenbat dauden toki egokian eta zenbat diren kolore zuzena toki okerrean. Edo utzi Emkayri zure kodea hausten. Joko errazak eta zailak, taula pantailan. Esan \"jokatu Kode-hauslea\".",
+  "examples": [
+   "jokatu Kode-hauslea",
+   "gorria, urdina, berdea, horia",
+   "jokatu Kode-hauslea, zuk asmatu",
+   "bi eta bat",
+   "jokatu Kode-hauslea erraza",
+   "zer saiatu dut",
+   "amore ematen dut",
+   "utzi jokatzeari"
+  ]
+ },
+ "cp": {
+  "title": "Kode-hauslea",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "mode": "Nork asmatzen du",
+  "guesses": "Saiakerak"
+ }
+}

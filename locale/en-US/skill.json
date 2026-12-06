@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pip_spec": "ovos-skill-code-breaker",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Code Breaker",
+  "description": "Crack a secret colour code by voice: say four colours, and Emkay tells how many are in the right place and how many are a right colour in the wrong place. Or let Emkay crack your code. Easy and hard games, with the board on the screen. Say \"play Code Breaker\".",
+  "examples": [
+    "play Code Breaker",
+    "red, blue, green, yellow",
+    "play Code Breaker, you guess",
+    "two and one",
+    "play an easy Code Breaker",
+    "what have I guessed",
+    "I give up",
+    "stop playing"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png"
+}

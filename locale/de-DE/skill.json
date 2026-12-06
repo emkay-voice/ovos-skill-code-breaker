@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pip_spec": "ovos-skill-code-breaker",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Codeknacker",
+  "description": "Knacke einen geheimen Farbcode per Stimme: Sag vier Farben, und Emkay sagt, wie viele am richtigen Platz sind und wie viele eine richtige Farbe am falschen Platz. Oder lass Emkay deinen Code knacken. Leichte und schwere Spiele, mit dem Brett auf dem Bildschirm. Sag \"spiele Codeknacker\".",
+  "examples": [
+    "spiele Codeknacker",
+    "rot, blau, grün, gelb",
+    "spiele Codeknacker, du rätst",
+    "zwei und eins",
+    "spiele einen leichten Codeknacker",
+    "was habe ich geraten",
+    "ich gebe auf",
+    "hör auf zu spielen"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png"
+}

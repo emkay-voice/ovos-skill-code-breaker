@@ -1,0 +1,241 @@
+{
+ "title": "Scassacodici",
+ "names": [
+  "scassacodici",
+  "scassa codici",
+  "il gioco del codice",
+  "il codice a colori",
+  "scassa il codice",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "rosso",
+   "rossa",
+   "rossi"
+  ],
+  "blue": [
+   "blu",
+   "azzurro",
+   "azzurra"
+  ],
+  "green": [
+   "verde",
+   "verdi"
+  ],
+  "yellow": [
+   "giallo",
+   "gialla",
+   "gialli"
+  ],
+  "purple": [
+   "viola",
+   "lilla"
+  ],
+  "orange": [
+   "arancione",
+   "arancio"
+  ],
+  "pink": [
+   "rosa"
+  ],
+  "white": [
+   "bianco",
+   "bianca",
+   "bianchi"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "zero",
+   "nessuno",
+   "nessuna",
+   "niente"
+  ],
+  "1": [
+   "uno",
+   "una",
+   "un"
+  ],
+  "2": [
+   "due"
+  ],
+  "3": [
+   "tre"
+  ],
+  "4": [
+   "quattro"
+  ],
+  "5": [
+   "cinque"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini",
+   "semplice"
+  ],
+  "hard": [
+   "difficile",
+   "duro"
+  ]
+ },
+ "you_guess": [
+  "indovini tu",
+  "tu indovini",
+  "indovina il mio codice",
+  "emkay indovina",
+  "faccio io il codice",
+  "penso io un codice",
+  "scassi tu"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo fare",
+  "regole"
+ ],
+ "history": [
+  "cosa ho provato",
+  "i miei tentativi",
+  "i tentativi",
+  "ripeti i tentativi",
+  "cosa hai provato"
+ ],
+ "colours_q": [
+  "quali colori",
+  "i colori",
+  "quali sono i colori"
+ ],
+ "left_q": [
+  "quanti tentativi",
+  "tentativi rimasti",
+  "quante volte"
+ ],
+ "give_up": [
+  "mi arrendo",
+  "arrendersi",
+  "dimmi il codice",
+  "qual è il codice",
+  "mostra il codice"
+ ],
+ "undo": [
+  "annulla",
+  "ritira",
+  "era sbagliato",
+  "risposta sbagliata",
+  "ho sbagliato"
+ ],
+ "all_right": [
+  "tutti giusti",
+  "tutti",
+  "ce l'hai",
+  "scassato",
+  "è quello",
+  "giusto",
+  "tutti al posto giusto"
+ ],
+ "none_right": [
+  "nessuno",
+  "nessuna",
+  "niente"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita",
+  "un nuovo codice"
+ ],
+ "say": {
+  "intro": "Benvenuto a Scassacodici!",
+  "welcome_back": "Bentornato a Scassacodici.",
+  "bye": "La partita è salvata. Di' gioca a Scassacodici per continuare.",
+  "list": "{items} e {last}",
+  "rules_break": "Ho nascosto un codice di {pegs} colori, tra {colours}. Un colore può ripetersi. Indovinalo dicendo {pegs} colori in ordine. Ti dico quanti sono al posto giusto, e quanti altri sono un colore giusto al posto sbagliato. Hai {max} tentativi.",
+  "rules_make": "Pensa a un codice di {pegs} colori, tra {colours}, e io lo scasserò. I colori possono ripetersi. Per ogni mio tentativo, dimmi due numeri: quanti sono al posto giusto, e quanti altri sono un colore giusto al posto sbagliato. Per esempio: due e uno.",
+  "status_break": "Il tentativo {n} era {code}: {feedback} Ti restano {left} tentativi.",
+  "fb": "{right} al posto giusto, e {place} colore giusto al posto sbagliato.",
+  "fb_none": "Nessuno di quei colori è nel codice.",
+  "left": "Ancora {left} tentativi.",
+  "cracked": [
+   "Hai scassato il codice in {n} tentativi! Bravo, scassacodici!",
+   "Scassato! {n} tentativi - notevole!"
+  ],
+  "out_of_guesses": "Niente più tentativi. Il codice era {code}. Riprova - di' nuova partita.",
+  "gave_up": "Il codice era {code}. Più fortuna la prossima volta!",
+  "say_colours": "Di' {pegs} colori in ordine, per esempio rosso, blu, verde, giallo.",
+  "wrong_count": "Ho sentito {got} colori, ma il codice ne ha {pegs}. Dilli tutti e {pegs} in ordine.",
+  "not_in_game": "{colour} non è in questo gioco. I colori sono {colours}.",
+  "colours_are": "I colori sono {colours}.",
+  "no_guesses": "Ancora nessun tentativo.",
+  "history_line": "Tentativo {n}: {code} - {feedback}",
+  "help_break": "Di' {pegs} colori in ordine per indovinare il mio codice. I colori sono {colours}. Puoi anche chiedere quanti tentativi restano, cosa hai provato, o dire mi arrendo.",
+  "help_make": "Sto indovinando il tuo codice di {pegs} colori. Rispondi a ogni tentativo con due numeri: posto giusto, e colore giusto al posto sbagliato. Di' tutti giusti quando ce l'ho, o annulla se hai risposto male.",
+  "my_guess": "Tentativo {n}: {code}?",
+  "ask_again": "Il mio tentativo è {code}. Quanti al posto giusto, e quanti colori giusti al posto sbagliato?",
+  "answer_how": "Dimmi due numeri: quanti al posto giusto, e quanti colori giusti al posto sbagliato. Per esempio: uno e due, oppure nessuno.",
+  "cannot_be": "Non può essere - il codice ha solo {pegs} colori. Riprova.",
+  "i_cracked": [
+   "Ho scassato il tuo codice in {n} tentativi!",
+   "Preso! {n} tentativi - il tuo codice è scassato."
+  ],
+  "i_give_up": "Ho finito i tentativi - il tuo codice mi ha battuto! Bravo.",
+  "no_code_fits": "Mmm, nessun codice va bene con tutte le tue risposte. Una deve essere sbagliata - di' annulla per ritirare l'ultima.",
+  "undone": "La tua ultima risposta è ritirata.",
+  "nothing_to_undo": "Non c'è ancora niente da ritirare."
+ },
+ "panel": {
+  "left": "Tentativi rimasti",
+  "colours": "Colori",
+  "right_place": "posto giusto",
+  "wrong_place": "colore giusto, posto sbagliato",
+  "won_break": "Scassato!",
+  "lost_break": "Il codice ha vinto",
+  "won_make": "Il tuo codice ha resistito!",
+  "lost_make": "Emkay l'ha scassato!",
+  "mode_break": "Indovini il codice di Emkay",
+  "mode_make": "Emkay indovina il tuo codice"
+ },
+ "store": {
+  "name": "Scassacodici",
+  "description": "Scassa un codice segreto di colori con la voce: di' quattro colori, ed Emkay dice quanti sono al posto giusto e quanti sono un colore giusto al posto sbagliato. Oppure lascia che Emkay scassi il tuo codice. Partite facili e difficili, con il tabellone sullo schermo. Di' \"gioca a Scassacodici\".",
+  "examples": [
+   "gioca a Scassacodici",
+   "rosso, blu, verde, giallo",
+   "gioca a Scassacodici, indovini tu",
+   "due e uno",
+   "gioca a uno Scassacodici facile",
+   "cosa ho provato",
+   "mi arrendo",
+   "smetti di giocare"
+  ]
+ },
+ "cp": {
+  "title": "Scassacodici",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "mode": "Chi indovina",
+  "guesses": "Tentativi"
+ }
+}

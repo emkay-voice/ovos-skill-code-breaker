@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Quebra-código",
+ "codebreaker.game": "O jogo",
+ "codebreaker.none": "Nenhum jogo guardado – diz jogar para começar um.",
+ "codebreaker.playing": "O jogo está em andamento.",
+ "codebreaker.play": "Jogar no dispositivo",
+ "codebreaker.started": "Começa no dispositivo.",
+ "codebreaker.reset": "Começar de novo",
+ "codebreaker.was_reset": "O jogo guardado foi apagado.",
+ "codebreaker.confirm_reset": "Apagar o jogo guardado?",
+ "codebreaker.stop": "Parar o jogo",
+ "codebreaker.settings": "Definições",
+ "codebreaker.pictures": "Mostrar imagens",
+ "codebreaker.layout": "Orientação do ecrã",
+ "codebreaker.layout_auto": "Como o ecrã está",
+ "codebreaker.layout_portrait": "Retrato",
+ "codebreaker.layout_landscape": "Paisagem",
+ "codebreaker.mode": "Quem adivinha",
+ "codebreaker.guesses": "Tentativas",
+ "codebreaker.intro": "Quebra um código secreto de cores com a voz: diz quatro cores, e a Emkay diz quantas estão no sítio certo e quantas são uma cor certa no sítio errado. Ou deixa a Emkay quebrar o teu código. Jogos fáceis e difíceis, com o tabuleiro no ecrã. Diz \"jogar Quebra-código\"."
+}

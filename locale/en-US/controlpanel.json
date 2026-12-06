@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Code Breaker",
+ "codebreaker.game": "The game",
+ "codebreaker.none": "No saved game – say play to start one.",
+ "codebreaker.playing": "The game is on now.",
+ "codebreaker.play": "Play on the device",
+ "codebreaker.started": "It starts on the device.",
+ "codebreaker.reset": "Start over",
+ "codebreaker.was_reset": "The saved game is gone.",
+ "codebreaker.confirm_reset": "Throw the saved game away?",
+ "codebreaker.stop": "Stop the game",
+ "codebreaker.settings": "Settings",
+ "codebreaker.pictures": "Show pictures",
+ "codebreaker.layout": "Screen layout",
+ "codebreaker.layout_auto": "As the screen stands",
+ "codebreaker.layout_portrait": "Standing (portrait)",
+ "codebreaker.layout_landscape": "Lying (landscape)",
+ "codebreaker.mode": "Who guesses",
+ "codebreaker.guesses": "Guesses",
+ "codebreaker.intro": "Crack a secret colour code by voice: say four colours, and Emkay tells how many are in the right place and how many are a right colour in the wrong place. Or let Emkay crack your code. Easy and hard games, with the board on the screen. Say \"play Code Breaker\"."
+}

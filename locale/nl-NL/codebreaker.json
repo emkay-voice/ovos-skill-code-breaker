@@ -1,0 +1,236 @@
+{
+ "title": "Codekraker",
+ "names": [
+  "codekraker",
+  "code kraker",
+  "het codespel",
+  "het kleurcodespel",
+  "kraak de code",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "rood",
+   "rode"
+  ],
+  "blue": [
+   "blauw",
+   "blauwe"
+  ],
+  "green": [
+   "groen",
+   "groene"
+  ],
+  "yellow": [
+   "geel",
+   "gele"
+  ],
+  "purple": [
+   "paars",
+   "paarse",
+   "lila"
+  ],
+  "orange": [
+   "oranje"
+  ],
+  "pink": [
+   "roze"
+  ],
+  "white": [
+   "wit",
+   "witte"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "nul",
+   "geen",
+   "niets"
+  ],
+  "1": [
+   "een",
+   "één"
+  ],
+  "2": [
+   "twee"
+  ],
+  "3": [
+   "drie"
+  ],
+  "4": [
+   "vier"
+  ],
+  "5": [
+   "vijf"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "eenvoudig",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke",
+   "lastig"
+  ]
+ },
+ "you_guess": [
+  "jij raadt",
+  "raad mijn code",
+  "emkay raadt",
+  "ik maak de code",
+  "ik bedenk een code",
+  "jij kraakt"
+ ],
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik doen",
+  "regels"
+ ],
+ "history": [
+  "wat heb ik geraden",
+  "mijn pogingen",
+  "de pogingen",
+  "herhaal de pogingen",
+  "wat heb jij geraden"
+ ],
+ "colours_q": [
+  "welke kleuren",
+  "de kleuren",
+  "wat zijn de kleuren"
+ ],
+ "left_q": [
+  "hoeveel pogingen",
+  "pogingen over",
+  "hoe vaak nog"
+ ],
+ "give_up": [
+  "ik geef op",
+  "opgeven",
+  "zeg de code",
+  "wat is de code",
+  "laat de code zien"
+ ],
+ "undo": [
+  "ongedaan maken",
+  "neem het terug",
+  "dat was fout",
+  "verkeerd antwoord",
+  "ik vergiste me"
+ ],
+ "all_right": [
+  "allemaal goed",
+  "allemaal",
+  "je hebt hem",
+  "gekraakt",
+  "dat is hem",
+  "goed",
+  "allemaal op de goede plek"
+ ],
+ "none_right": [
+  "geen",
+  "niets",
+  "geen enkele"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel",
+  "een nieuwe code"
+ ],
+ "say": {
+  "intro": "Welkom bij Codekraker!",
+  "welcome_back": "Welkom terug bij Codekraker.",
+  "bye": "Het spel is bewaard. Zeg speel Codekraker om verder te gaan.",
+  "list": "{items} en {last}",
+  "rules_break": "Ik heb een code van {pegs} kleuren verstopt, uit {colours}. Een kleur kan vaker voorkomen. Raad hem door {pegs} kleuren op volgorde te zeggen. Ik zeg hoeveel er op de goede plek staan, en hoeveel er nog een goede kleur op de verkeerde plek zijn. Je hebt {max} pogingen.",
+  "rules_make": "Bedenk een code van {pegs} kleuren, uit {colours}, en ik kraak hem. Kleuren mogen herhalen. Zeg bij elke poging van mij twee getallen: hoeveel er op de goede plek staan, en hoeveel er nog een goede kleur op de verkeerde plek zijn. Bijvoorbeeld: twee en een.",
+  "status_break": "Poging {n} was {code}: {feedback} Je hebt nog {left} pogingen.",
+  "fb": "{right} op de goede plek, en {place} goede kleur op de verkeerde plek.",
+  "fb_none": "Geen van die kleuren zit in de code.",
+  "left": "Nog {left} pogingen.",
+  "cracked": [
+   "Je hebt de code gekraakt in {n} pogingen! Goed gedaan, codekraker!",
+   "Gekraakt! {n} pogingen - indrukwekkend!"
+  ],
+  "out_of_guesses": "Geen pogingen meer. De code was {code}. Probeer het opnieuw - zeg nieuw spel.",
+  "gave_up": "De code was {code}. Volgende keer beter!",
+  "say_colours": "Zeg {pegs} kleuren op volgorde, bijvoorbeeld rood, blauw, groen, geel.",
+  "wrong_count": "Ik hoorde {got} kleuren, maar de code heeft er {pegs}. Zeg ze alle {pegs} op volgorde.",
+  "not_in_game": "{colour} doet niet mee in dit spel. De kleuren zijn {colours}.",
+  "colours_are": "De kleuren zijn {colours}.",
+  "no_guesses": "Nog geen pogingen.",
+  "history_line": "Poging {n}: {code} - {feedback}",
+  "help_break": "Zeg {pegs} kleuren op volgorde om mijn code te raden. De kleuren zijn {colours}. Je kunt ook vragen hoeveel pogingen er over zijn, wat je hebt geraden, of zeggen ik geef op.",
+  "help_make": "Ik raad jouw code van {pegs} kleuren. Antwoord op elke poging met twee getallen: goede plek, en goede kleur op de verkeerde plek. Zeg allemaal goed als ik hem heb, of ongedaan maken als je verkeerd antwoordde.",
+  "my_guess": "Poging {n}: {code}?",
+  "ask_again": "Mijn poging is {code}. Hoeveel op de goede plek, en hoeveel goede kleuren op de verkeerde plek?",
+  "answer_how": "Zeg twee getallen: hoeveel op de goede plek, en hoeveel goede kleuren op de verkeerde plek. Bijvoorbeeld: een en twee, of geen.",
+  "cannot_be": "Dat kan niet - de code heeft maar {pegs} kleuren. Probeer het opnieuw.",
+  "i_cracked": [
+   "Ik heb jouw code gekraakt in {n} pogingen!",
+   "Hebbes! {n} pogingen - je code is gekraakt."
+  ],
+  "i_give_up": "Mijn pogingen zijn op - jouw code heeft me verslagen! Goed gedaan.",
+  "no_code_fits": "Hmm, geen enkele code past bij al je antwoorden. Eén moet fout zijn - zeg ongedaan maken om de laatste terug te nemen.",
+  "undone": "Je laatste antwoord is teruggenomen.",
+  "nothing_to_undo": "Er is nog niets om terug te nemen."
+ },
+ "panel": {
+  "left": "Pogingen over",
+  "colours": "Kleuren",
+  "right_place": "goede plek",
+  "wrong_place": "goede kleur, verkeerde plek",
+  "won_break": "Gekraakt!",
+  "lost_break": "De code won",
+  "won_make": "Jouw code hield stand!",
+  "lost_make": "Emkay kraakte hem!",
+  "mode_break": "Jij raadt Emkays code",
+  "mode_make": "Emkay raadt jouw code"
+ },
+ "store": {
+  "name": "Codekraker",
+  "description": "Kraak een geheime kleurcode met je stem: zeg vier kleuren, en Emkay vertelt hoeveel er op de goede plek staan en hoeveel er een goede kleur op de verkeerde plek zijn. Of laat Emkay jouw code kraken. Makkelijke en moeilijke spellen, met het bord op het scherm. Zeg \"speel Codekraker\".",
+  "examples": [
+   "speel Codekraker",
+   "rood, blauw, groen, geel",
+   "speel Codekraker, jij raadt",
+   "twee en een",
+   "speel een makkelijke Codekraker",
+   "wat heb ik geraden",
+   "ik geef op",
+   "stop met spelen"
+  ]
+ },
+ "cp": {
+  "title": "Codekraker",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "mode": "Wie raadt",
+  "guesses": "Pogingen"
+ }
+}

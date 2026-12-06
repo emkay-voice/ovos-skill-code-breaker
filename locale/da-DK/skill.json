@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pip_spec": "ovos-skill-code-breaker",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kodeknækker",
+  "description": "Knæk en hemmelig farvekode med stemmen: sig fire farver, og Emkay fortæller, hvor mange der er på rigtig plads, og hvor mange der er en rigtig farve på forkert plads. Eller lad Emkay knække din kode. Lette og svære spil, med brættet på skærmen. Sig \"spil Kodeknækker\".",
+  "examples": [
+    "spil Kodeknækker",
+    "rød, blå, grøn, gul",
+    "spil Kodeknækker, du gætter",
+    "to og en",
+    "spil en let Kodeknækker",
+    "hvad har jeg gættet",
+    "jeg giver op",
+    "stop spillet"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png"
+}

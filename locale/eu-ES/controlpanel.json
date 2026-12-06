@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Kode-hauslea",
+ "codebreaker.game": "Jokoa",
+ "codebreaker.none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+ "codebreaker.playing": "Jokoa martxan dago.",
+ "codebreaker.play": "Jokatu gailuan",
+ "codebreaker.started": "Gailuan hasten da.",
+ "codebreaker.reset": "Hasi berriro",
+ "codebreaker.was_reset": "Gordetako jokoa ezabatu da.",
+ "codebreaker.confirm_reset": "Gordetako jokoa ezabatu?",
+ "codebreaker.stop": "Gelditu jokoa",
+ "codebreaker.settings": "Ezarpenak",
+ "codebreaker.pictures": "Erakutsi irudiak",
+ "codebreaker.layout": "Pantailaren norabidea",
+ "codebreaker.layout_auto": "Pantaila dagoen bezala",
+ "codebreaker.layout_portrait": "Bertikala",
+ "codebreaker.layout_landscape": "Horizontala",
+ "codebreaker.mode": "Nork asmatzen du",
+ "codebreaker.guesses": "Saiakerak",
+ "codebreaker.intro": "Hautsi kolore-kode sekretu bat ahotsez: esan lau kolore, eta Emkayk esango dizu zenbat dauden toki egokian eta zenbat diren kolore zuzena toki okerrean. Edo utzi Emkayri zure kodea hausten. Joko errazak eta zailak, taula pantailan. Esan \"jokatu Kode-hauslea\"."
+}

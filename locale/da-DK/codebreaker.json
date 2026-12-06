@@ -1,0 +1,248 @@
+{
+ "title": "Kodeknækker",
+ "names": [
+  "kodeknækker",
+  "kodeknækkeren",
+  "kode knækker",
+  "kodespillet",
+  "farvekoden",
+  "farvekodespillet",
+  "knæk koden",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "rød",
+   "røde"
+  ],
+  "blue": [
+   "blå",
+   "blåt"
+  ],
+  "green": [
+   "grøn",
+   "grønne",
+   "grønt"
+  ],
+  "yellow": [
+   "gul",
+   "gule",
+   "gult"
+  ],
+  "purple": [
+   "lilla",
+   "violet"
+  ],
+  "orange": [
+   "orange"
+  ],
+  "pink": [
+   "lyserød",
+   "pink",
+   "lyserøde"
+  ],
+  "white": [
+   "hvid",
+   "hvide",
+   "hvidt"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "nul",
+   "ingen",
+   "intet"
+  ],
+  "1": [
+   "en",
+   "et",
+   "én",
+   "ét"
+  ],
+  "2": [
+   "to"
+  ],
+  "3": [
+   "tre"
+  ],
+  "4": [
+   "fire"
+  ],
+  "5": [
+   "fem"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "let",
+   "nem",
+   "nemt",
+   "for børn",
+   "en let"
+  ],
+  "hard": [
+   "svær",
+   "svært",
+   "en svær",
+   "vanskelig"
+  ]
+ },
+ "you_guess": [
+  "du gætter",
+  "du skal gætte",
+  "gæt min kode",
+  "emkay gætter",
+  "jeg laver koden",
+  "jeg finder på en kode",
+  "jeg gemmer koden",
+  "du knækker"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg gøre",
+  "reglerne"
+ ],
+ "history": [
+  "hvad har jeg gættet",
+  "mine gæt",
+  "gættene",
+  "gentag gættene",
+  "hvad har du gættet"
+ ],
+ "colours_q": [
+  "hvilke farver",
+  "farverne",
+  "hvad er farverne"
+ ],
+ "left_q": [
+  "hvor mange gæt",
+  "gæt tilbage",
+  "hvor mange forsøg"
+ ],
+ "give_up": [
+  "jeg giver op",
+  "giv op",
+  "sig koden",
+  "hvad er koden",
+  "vis koden"
+ ],
+ "undo": [
+  "fortryd",
+  "tag det tilbage",
+  "det var forkert",
+  "forkert svar",
+  "jeg tog fejl"
+ ],
+ "all_right": [
+  "alle rigtige",
+  "alle sammen",
+  "du har den",
+  "du knækkede den",
+  "det er den",
+  "rigtigt",
+  "alle på rigtig plads"
+ ],
+ "none_right": [
+  "ingen",
+  "ingenting",
+  "ingen rigtige"
+ ],
+ "quit": [
+  "stop spillet",
+  "slut spillet",
+  "jeg vil stoppe",
+  "pause spillet",
+  "hold pause"
+ ],
+ "restart": [
+  "start forfra",
+  "forfra",
+  "nyt spil",
+  "en ny kode"
+ ],
+ "say": {
+  "intro": "Velkommen til Kodeknækker!",
+  "welcome_back": "Velkommen tilbage til Kodeknækker.",
+  "bye": "Spillet er gemt. Sig spil Kodeknækker for at fortsætte.",
+  "list": "{items} og {last}",
+  "rules_break": "Jeg har gemt en kode på {pegs} farver, af {colours}. En farve kan komme flere gange. Gæt den ved at sige {pegs} farver i rækkefølge. Jeg siger, hvor mange der er på rigtig plads, og hvor mange flere der er en rigtig farve på forkert plads. Du har {max} gæt.",
+  "rules_make": "Find på en kode med {pegs} farver, af {colours}, så knækker jeg den. Farver må gentages. Til hvert af mine gæt siger du to tal: hvor mange der er på rigtig plads, og hvor mange flere der er en rigtig farve på forkert plads. For eksempel: to og en.",
+  "status_break": "Gæt {n} var {code}: {feedback} Du har {left} gæt tilbage.",
+  "fb": "{right} på rigtig plads, og {place} rigtig farve på forkert plads.",
+  "fb_none": "Ingen af de farver er i koden.",
+  "left": "{left} gæt tilbage.",
+  "cracked": [
+   "Du knækkede koden på {n} gæt! Flot klaret, kodeknækker!",
+   "Knækket! {n} gæt - imponerende!"
+  ],
+  "out_of_guesses": "Ikke flere gæt. Koden var {code}. Prøv igen - sig nyt spil.",
+  "gave_up": "Koden var {code}. Bedre held næste gang!",
+  "say_colours": "Sig {pegs} farver i rækkefølge, for eksempel rød, blå, grøn, gul.",
+  "wrong_count": "Jeg hørte {got} farver, men koden har {pegs}. Sig alle {pegs} i rækkefølge.",
+  "not_in_game": "{colour} er ikke med i dette spil. Farverne er {colours}.",
+  "colours_are": "Farverne er {colours}.",
+  "no_guesses": "Ingen gæt endnu.",
+  "history_line": "Gæt {n}: {code} - {feedback}",
+  "help_break": "Sig {pegs} farver i rækkefølge for at gætte min kode. Farverne er {colours}. Du kan også spørge, hvor mange gæt der er tilbage, hvad du har gættet, eller sige jeg giver op.",
+  "help_make": "Jeg gætter din kode på {pegs} farver. Svar på hvert gæt med to tal: rigtig plads, og rigtig farve på forkert plads. Sig alle rigtige, når jeg har den, eller fortryd, hvis du svarede forkert.",
+  "my_guess": "Gæt {n}: {code}?",
+  "ask_again": "Mit gæt er {code}. Hvor mange på rigtig plads, og hvor mange rigtige farver på forkert plads?",
+  "answer_how": "Sig to tal: hvor mange på rigtig plads, og hvor mange rigtige farver på forkert plads. For eksempel: en og to, eller ingen.",
+  "cannot_be": "Det kan ikke passe - der er kun {pegs} farver i koden. Prøv igen.",
+  "i_cracked": [
+   "Jeg knækkede din kode på {n} gæt!",
+   "Fik den! {n} gæt - din kode er knækket."
+  ],
+  "i_give_up": "Jeg har ikke flere gæt - din kode slog mig! Flot.",
+  "no_code_fits": "Hmm, ingen kode passer med alle dine svar. Et af dem må være forkert - sig fortryd for at tage det sidste tilbage.",
+  "undone": "Dit sidste svar er taget tilbage.",
+  "nothing_to_undo": "Der er ikke noget at tage tilbage endnu."
+ },
+ "panel": {
+  "left": "Gæt tilbage",
+  "colours": "Farver",
+  "right_place": "rigtig plads",
+  "wrong_place": "rigtig farve, forkert plads",
+  "won_break": "Knækket!",
+  "lost_break": "Koden vandt",
+  "won_make": "Din kode holdt!",
+  "lost_make": "Emkay knækkede den!",
+  "mode_break": "Du gætter Emkays kode",
+  "mode_make": "Emkay gætter din kode"
+ },
+ "store": {
+  "name": "Kodeknækker",
+  "description": "Knæk en hemmelig farvekode med stemmen: sig fire farver, og Emkay fortæller, hvor mange der er på rigtig plads, og hvor mange der er en rigtig farve på forkert plads. Eller lad Emkay knække din kode. Lette og svære spil, med brættet på skærmen. Sig \"spil Kodeknækker\".",
+  "examples": [
+   "spil Kodeknækker",
+   "rød, blå, grøn, gul",
+   "spil Kodeknækker, du gætter",
+   "to og en",
+   "spil en let Kodeknækker",
+   "hvad har jeg gættet",
+   "jeg giver op",
+   "stop spillet"
+  ]
+ },
+ "cp": {
+  "title": "Kodeknækker",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "mode": "Hvem gætter",
+  "guesses": "Gæt"
+ }
+}

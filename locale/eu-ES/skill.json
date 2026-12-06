@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pip_spec": "ovos-skill-code-breaker",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kode-hauslea",
+  "description": "Hautsi kolore-kode sekretu bat ahotsez: esan lau kolore, eta Emkayk esango dizu zenbat dauden toki egokian eta zenbat diren kolore zuzena toki okerrean. Edo utzi Emkayri zure kodea hausten. Joko errazak eta zailak, taula pantailan. Esan \"jokatu Kode-hauslea\".",
+  "examples": [
+    "jokatu Kode-hauslea",
+    "gorria, urdina, berdea, horia",
+    "jokatu Kode-hauslea, zuk asmatu",
+    "bi eta bat",
+    "jokatu Kode-hauslea erraza",
+    "zer saiatu dut",
+    "amore ematen dut",
+    "utzi jokatzeari"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png"
+}

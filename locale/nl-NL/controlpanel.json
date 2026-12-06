@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Codekraker",
+ "codebreaker.game": "Het spel",
+ "codebreaker.none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+ "codebreaker.playing": "Het spel is nu bezig.",
+ "codebreaker.play": "Speel op het apparaat",
+ "codebreaker.started": "Het begint op het apparaat.",
+ "codebreaker.reset": "Opnieuw beginnen",
+ "codebreaker.was_reset": "Het bewaarde spel is weg.",
+ "codebreaker.confirm_reset": "Het bewaarde spel weggooien?",
+ "codebreaker.stop": "Stop het spel",
+ "codebreaker.settings": "Instellingen",
+ "codebreaker.pictures": "Afbeeldingen tonen",
+ "codebreaker.layout": "Schermstand",
+ "codebreaker.layout_auto": "Zoals het scherm staat",
+ "codebreaker.layout_portrait": "Staand",
+ "codebreaker.layout_landscape": "Liggend",
+ "codebreaker.mode": "Wie raadt",
+ "codebreaker.guesses": "Pogingen",
+ "codebreaker.intro": "Kraak een geheime kleurcode met je stem: zeg vier kleuren, en Emkay vertelt hoeveel er op de goede plek staan en hoeveel er een goede kleur op de verkeerde plek zijn. Of laat Emkay jouw code kraken. Makkelijke en moeilijke spellen, met het bord op het scherm. Zeg \"speel Codekraker\"."
+}

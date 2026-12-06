@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pip_spec": "ovos-skill-code-breaker",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Casse-code",
+  "description": "Casse un code de couleurs secret à la voix : dis quatre couleurs, et Emkay dit combien sont à la bonne place et combien sont une bonne couleur à la mauvaise place. Ou laisse Emkay casser ton code. Parties faciles et difficiles, avec le plateau à l'écran. Dis \"joue à Casse-code\".",
+  "examples": [
+    "joue à Casse-code",
+    "rouge, bleu, vert, jaune",
+    "joue à Casse-code, tu devines",
+    "deux et un",
+    "joue à un Casse-code facile",
+    "qu'est-ce que j'ai proposé",
+    "j'abandonne",
+    "arrête de jouer"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png"
+}

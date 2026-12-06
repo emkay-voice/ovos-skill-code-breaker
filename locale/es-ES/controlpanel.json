@@ -1,0 +1,21 @@
+{
+ "codebreaker.title": "Rompecódigos",
+ "codebreaker.game": "La partida",
+ "codebreaker.none": "No hay partida guardada – di juega para empezar una.",
+ "codebreaker.playing": "La partida está en curso.",
+ "codebreaker.play": "Jugar en el dispositivo",
+ "codebreaker.started": "Empieza en el dispositivo.",
+ "codebreaker.reset": "Empezar de nuevo",
+ "codebreaker.was_reset": "La partida guardada se ha borrado.",
+ "codebreaker.confirm_reset": "¿Borrar la partida guardada?",
+ "codebreaker.stop": "Parar la partida",
+ "codebreaker.settings": "Ajustes",
+ "codebreaker.pictures": "Mostrar imágenes",
+ "codebreaker.layout": "Orientación de la pantalla",
+ "codebreaker.layout_auto": "Según la pantalla",
+ "codebreaker.layout_portrait": "Vertical",
+ "codebreaker.layout_landscape": "Horizontal",
+ "codebreaker.mode": "Quién adivina",
+ "codebreaker.guesses": "Intentos",
+ "codebreaker.intro": "Descifra un código de colores secreto con la voz: di cuatro colores, y Emkay dice cuántos están en su sitio y cuántos son un color correcto en el sitio equivocado. O deja que Emkay descifre tu código. Partidas fáciles y difíciles, con el tablero en la pantalla. Di \"juega a Rompecódigos\"."
+}

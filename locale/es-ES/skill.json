@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-code-breaker.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-code-breaker",
+  "package_name": "ovos-skill-code-breaker",
+  "pip_spec": "ovos-skill-code-breaker",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Rompecódigos",
+  "description": "Descifra un código de colores secreto con la voz: di cuatro colores, y Emkay dice cuántos están en su sitio y cuántos son un color correcto en el sitio equivocado. O deja que Emkay descifre tu código. Partidas fáciles y difíciles, con el tablero en la pantalla. Di \"juega a Rompecódigos\".",
+  "examples": [
+    "juega a Rompecódigos",
+    "rojo, azul, verde, amarillo",
+    "juega a Rompecódigos, tú adivinas",
+    "dos y uno",
+    "juega a un Rompecódigos fácil",
+    "qué he probado",
+    "me rindo",
+    "deja de jugar"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "logic",
+    "kids"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png"
+}

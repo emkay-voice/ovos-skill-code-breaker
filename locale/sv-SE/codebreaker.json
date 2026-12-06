@@ -1,0 +1,240 @@
+{
+ "title": "Kodknäckare",
+ "names": [
+  "kodknäckare",
+  "kodknäckaren",
+  "kod knäckare",
+  "kodspelet",
+  "färgkoden",
+  "färgkodspelet",
+  "knäck koden",
+  "code breaker"
+ ],
+ "colours": {
+  "red": [
+   "röd",
+   "röda",
+   "rött"
+  ],
+  "blue": [
+   "blå",
+   "blått"
+  ],
+  "green": [
+   "grön",
+   "gröna",
+   "grönt"
+  ],
+  "yellow": [
+   "gul",
+   "gula",
+   "gult"
+  ],
+  "purple": [
+   "lila",
+   "violett"
+  ],
+  "orange": [
+   "orange"
+  ],
+  "pink": [
+   "rosa"
+  ],
+  "white": [
+   "vit",
+   "vita",
+   "vitt"
+  ]
+ },
+ "numbers": {
+  "0": [
+   "noll",
+   "ingen",
+   "inga",
+   "inget"
+  ],
+  "1": [
+   "en",
+   "ett"
+  ],
+  "2": [
+   "två"
+  ],
+  "3": [
+   "tre"
+  ],
+  "4": [
+   "fyra"
+  ],
+  "5": [
+   "fem"
+  ]
+ },
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkelt",
+   "för barn"
+  ],
+  "hard": [
+   "svårt",
+   "svår"
+  ]
+ },
+ "you_guess": [
+  "du gissar",
+  "gissa min kod",
+  "emkay gissar",
+  "jag gör koden",
+  "jag hittar på en kod",
+  "du knäcker"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag göra",
+  "reglerna"
+ ],
+ "history": [
+  "vad har jag gissat",
+  "mina gissningar",
+  "gissningarna",
+  "upprepa gissningarna",
+  "vad har du gissat"
+ ],
+ "colours_q": [
+  "vilka färger",
+  "färgerna",
+  "vad är färgerna"
+ ],
+ "left_q": [
+  "hur många gissningar",
+  "gissningar kvar",
+  "hur många försök"
+ ],
+ "give_up": [
+  "jag ger upp",
+  "ge upp",
+  "säg koden",
+  "vad är koden",
+  "visa koden"
+ ],
+ "undo": [
+  "ångra",
+  "ta tillbaka",
+  "det var fel",
+  "fel svar",
+  "jag tog fel"
+ ],
+ "all_right": [
+  "alla rätt",
+  "alla",
+  "du har den",
+  "knäckt",
+  "det är den",
+  "rätt",
+  "alla på rätt plats"
+ ],
+ "none_right": [
+  "ingen",
+  "inga",
+  "inget rätt"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel",
+  "en ny kod"
+ ],
+ "say": {
+  "intro": "Välkommen till Kodknäckare!",
+  "welcome_back": "Välkommen tillbaka till Kodknäckare.",
+  "bye": "Spelet är sparat. Säg spela Kodknäckare för att fortsätta.",
+  "list": "{items} och {last}",
+  "rules_break": "Jag har gömt en kod med {pegs} färger, av {colours}. En färg kan komma flera gånger. Gissa den genom att säga {pegs} färger i ordning. Jag säger hur många som är på rätt plats, och hur många fler som är en rätt färg på fel plats. Du har {max} gissningar.",
+  "rules_make": "Hitta på en kod med {pegs} färger, av {colours}, så knäcker jag den. Färger får upprepas. Säg två tal för varje gissning jag gör: hur många som är på rätt plats, och hur många fler som är en rätt färg på fel plats. Till exempel: två och en.",
+  "status_break": "Gissning {n} var {code}: {feedback} Du har {left} gissningar kvar.",
+  "fb": "{right} på rätt plats, och {place} rätt färg på fel plats.",
+  "fb_none": "Ingen av de färgerna finns i koden.",
+  "left": "{left} gissningar kvar.",
+  "cracked": [
+   "Du knäckte koden på {n} gissningar! Bra jobbat, kodknäckare!",
+   "Knäckt! {n} gissningar - imponerande!"
+  ],
+  "out_of_guesses": "Inga fler gissningar. Koden var {code}. Försök igen - säg nytt spel.",
+  "gave_up": "Koden var {code}. Bättre lycka nästa gång!",
+  "say_colours": "Säg {pegs} färger i ordning, till exempel röd, blå, grön, gul.",
+  "wrong_count": "Jag hörde {got} färger, men koden har {pegs}. Säg alla {pegs} i ordning.",
+  "not_in_game": "{colour} är inte med i det här spelet. Färgerna är {colours}.",
+  "colours_are": "Färgerna är {colours}.",
+  "no_guesses": "Inga gissningar än.",
+  "history_line": "Gissning {n}: {code} - {feedback}",
+  "help_break": "Säg {pegs} färger i ordning för att gissa min kod. Färgerna är {colours}. Du kan också fråga hur många gissningar som är kvar, vad du har gissat, eller säga jag ger upp.",
+  "help_make": "Jag gissar din kod med {pegs} färger. Svara på varje gissning med två tal: rätt plats, och rätt färg på fel plats. Säg alla rätt när jag har den, eller ångra om du svarade fel.",
+  "my_guess": "Gissning {n}: {code}?",
+  "ask_again": "Min gissning är {code}. Hur många på rätt plats, och hur många rätta färger på fel plats?",
+  "answer_how": "Säg två tal: hur många på rätt plats, och hur många rätta färger på fel plats. Till exempel: en och två, eller ingen.",
+  "cannot_be": "Det kan inte stämma - koden har bara {pegs} färger. Försök igen.",
+  "i_cracked": [
+   "Jag knäckte din kod på {n} gissningar!",
+   "Fick den! {n} gissningar - din kod är knäckt."
+  ],
+  "i_give_up": "Jag har inga gissningar kvar - din kod slog mig! Bra jobbat.",
+  "no_code_fits": "Hmm, ingen kod passar med alla dina svar. Ett av dem måste vara fel - säg ångra för att ta tillbaka det sista.",
+  "undone": "Ditt sista svar är taget tillbaka.",
+  "nothing_to_undo": "Det finns inget att ta tillbaka än."
+ },
+ "panel": {
+  "left": "Gissningar kvar",
+  "colours": "Färger",
+  "right_place": "rätt plats",
+  "wrong_place": "rätt färg, fel plats",
+  "won_break": "Knäckt!",
+  "lost_break": "Koden vann",
+  "won_make": "Din kod höll!",
+  "lost_make": "Emkay knäckte den!",
+  "mode_break": "Du gissar Emkays kod",
+  "mode_make": "Emkay gissar din kod"
+ },
+ "store": {
+  "name": "Kodknäckare",
+  "description": "Knäck en hemlig färgkod med rösten: säg fyra färger, så berättar Emkay hur många som är på rätt plats och hur många som är en rätt färg på fel plats. Eller låt Emkay knäcka din kod. Lätta och svåra spel, med brädet på skärmen. Säg \"spela Kodknäckare\".",
+  "examples": [
+   "spela Kodknäckare",
+   "röd, blå, grön, gul",
+   "spela Kodknäckare, du gissar",
+   "två och en",
+   "spela en lätt Kodknäckare",
+   "vad har jag gissat",
+   "jag ger upp",
+   "sluta spela"
+  ]
+ },
+ "cp": {
+  "title": "Kodknäckare",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "mode": "Vem gissar",
+  "guesses": "Gissningar"
+ }
+}
