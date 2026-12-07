@@ -18,5 +18,7 @@
  "codebreaker.mode": "Chi indovina",
  "codebreaker.guesses": "Tentativi",
  "codebreaker.intro": "Scassa un codice segreto di colori con la voce: di' quattro colori, ed Emkay dice quanti sono al posto giusto e quanti sono un colore giusto al posto sbagliato. Oppure lascia che Emkay scassi il tuo codice. Partite facili e difficili, con il tabellone sullo schermo. Di' \"gioca a Scassacodici\".",
- "codebreaker.rules": "Regole • Emkay nasconde un codice di 4 colori tra 6 (facile: 3 tra 4, difficile: 5 tra 8). Un colore può ripetersi. • Indovinalo dicendo i colori in ordine, per esempio: rosso, blu, verde, giallo. • Un piolo d'oro: un colore giusto al posto giusto. • Un anello bianco: un colore giusto, ma al posto sbagliato. • Scassa il codice in 10 tentativi (difficile: 12). • Oppure lascia indovinare Emkay: pensa a un codice e rispondi a ogni tentativo con due numeri - posto giusto, e colore giusto al posto sbagliato."
+ "codebreaker.rules": "Regole • Emkay nasconde un codice di 4 colori tra 6 (facile: 3 tra 4, difficile: 5 tra 8). Un colore può ripetersi. • Indovinalo dicendo i colori in ordine, per esempio: rosso, blu, verde, giallo. • Un piolo d'oro: un colore giusto al posto giusto. • Un anello bianco: un colore giusto, ma al posto sbagliato. • Scassa il codice in 10 tentativi (difficile: 12). • Oppure lascia indovinare Emkay: pensa a un codice e rispondi a ogni tentativo con due numeri - posto giusto, e colore giusto al posto sbagliato.",
+ "codebreaker.answer_seconds": "Tempo per pensare (secondi)",
+ "codebreaker.answer_seconds.hint": "Quanto aspetta in silenzio una risposta – ascoltando senza parola di attivazione – prima di un gentile promemoria."
 }

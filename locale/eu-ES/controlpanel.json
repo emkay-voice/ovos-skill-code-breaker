@@ -18,5 +18,7 @@
  "codebreaker.mode": "Nork asmatzen du",
  "codebreaker.guesses": "Saiakerak",
  "codebreaker.intro": "Hautsi kolore-kode sekretu bat ahotsez: esan lau kolore, eta Emkayk esango dizu zenbat dauden toki egokian eta zenbat diren kolore zuzena toki okerrean. Edo utzi Emkayri zure kodea hausten. Joko errazak eta zailak, taula pantailan. Esan \"jokatu Kode-hauslea\".",
- "codebreaker.rules": "Arauak • Emkayk 6 koloretatik 4ko kode bat ezkutatzen du (erraza: 4tik 3, zaila: 8tik 5). Kolore bat errepika daiteke. • Asmatu koloreak ordenan esanez, adibidez: gorria, urdina, berdea, horia. • Urrezko ziria: kolore zuzena toki egokian. • Eraztun zuria: kolore zuzena, baina toki okerrean. • Hautsi kodea 10 saiakeratan (zaila: 12). • Edo utzi Emkayri asmatzen: pentsa kode bat, eta erantzun saiakera bakoitzari bi zenbakirekin - toki egokian, eta kolore zuzena toki okerrean."
+ "codebreaker.rules": "Arauak • Emkayk 6 koloretatik 4ko kode bat ezkutatzen du (erraza: 4tik 3, zaila: 8tik 5). Kolore bat errepika daiteke. • Asmatu koloreak ordenan esanez, adibidez: gorria, urdina, berdea, horia. • Urrezko ziria: kolore zuzena toki egokian. • Eraztun zuria: kolore zuzena, baina toki okerrean. • Hautsi kodea 10 saiakeratan (zaila: 12). • Edo utzi Emkayri asmatzen: pentsa kode bat, eta erantzun saiakera bakoitzari bi zenbakirekin - toki egokian, eta kolore zuzena toki okerrean.",
+ "codebreaker.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "codebreaker.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik."
 }

@@ -18,5 +18,7 @@
  "codebreaker.mode": "Quem adivinha",
  "codebreaker.guesses": "Tentativas",
  "codebreaker.intro": "Quebra um código secreto de cores com a voz: diz quatro cores, e a Emkay diz quantas estão no sítio certo e quantas são uma cor certa no sítio errado. Ou deixa a Emkay quebrar o teu código. Jogos fáceis e difíceis, com o tabuleiro no ecrã. Diz \"jogar Quebra-código\".",
- "codebreaker.rules": "Regras • A Emkay esconde um código de 4 cores entre 6 (fácil: 3 entre 4, difícil: 5 entre 8). Uma cor pode repetir-se. • Adivinha dizendo as cores por ordem, por exemplo: vermelho, azul, verde, amarelo. • Um pino dourado: uma cor certa no sítio certo. • Um anel branco: uma cor certa, mas no sítio errado. • Quebra o código em 10 tentativas (difícil: 12). • Ou deixa a Emkay adivinhar: pensa num código e responde a cada tentativa com dois números - sítio certo, e cor certa no sítio errado."
+ "codebreaker.rules": "Regras • A Emkay esconde um código de 4 cores entre 6 (fácil: 3 entre 4, difícil: 5 entre 8). Uma cor pode repetir-se. • Adivinha dizendo as cores por ordem, por exemplo: vermelho, azul, verde, amarelo. • Um pino dourado: uma cor certa no sítio certo. • Um anel branco: uma cor certa, mas no sítio errado. • Quebra o código em 10 tentativas (difícil: 12). • Ou deixa a Emkay adivinhar: pensa num código e responde a cada tentativa com dois números - sítio certo, e cor certa no sítio errado.",
+ "codebreaker.answer_seconds": "Tempo para pensar (segundos)",
+ "codebreaker.answer_seconds.hint": "Quanto tempo espera em silêncio por uma resposta – a ouvir sem palavra de ativação – antes de um lembrete simpático."
 }

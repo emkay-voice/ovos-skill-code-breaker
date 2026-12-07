@@ -18,5 +18,7 @@
  "codebreaker.mode": "Vem gissar",
  "codebreaker.guesses": "Gissningar",
  "codebreaker.intro": "Knäck en hemlig färgkod med rösten: säg fyra färger, så berättar Emkay hur många som är på rätt plats och hur många som är en rätt färg på fel plats. Eller låt Emkay knäcka din kod. Lätta och svåra spel, med brädet på skärmen. Säg \"spela Kodknäckare\".",
- "codebreaker.rules": "Regler • Emkay gömmer en kod med 4 färger av 6 (lätt: 3 av 4, svår: 5 av 8). En färg kan komma flera gånger. • Gissa den genom att säga färgerna i ordning, till exempel: röd, blå, grön, gul. • En guldpinne: en rätt färg på rätt plats. • En vit ring: en rätt färg, men på fel plats. • Knäck koden på 10 gissningar (svår: 12). • Eller låt Emkay gissa: hitta på en kod och svara på varje gissning med två tal - rätt plats, och rätt färg på fel plats."
+ "codebreaker.rules": "Regler • Emkay gömmer en kod med 4 färger av 6 (lätt: 3 av 4, svår: 5 av 8). En färg kan komma flera gånger. • Gissa den genom att säga färgerna i ordning, till exempel: röd, blå, grön, gul. • En guldpinne: en rätt färg på rätt plats. • En vit ring: en rätt färg, men på fel plats. • Knäck koden på 10 gissningar (svår: 12). • Eller låt Emkay gissa: hitta på en kod och svara på varje gissning med två tal - rätt plats, och rätt färg på fel plats.",
+ "codebreaker.answer_seconds": "Betänketid (sekunder)",
+ "codebreaker.answer_seconds.hint": "Hur länge den väntar tyst på ett svar – och lyssnar utan väckningsord – innan en vänlig påminnelse."
 }

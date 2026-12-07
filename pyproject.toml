@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-code-breaker"
-version = "0.1.0a2"
+version = "0.1.0a3"
 description = "Code Breaker: crack Emkay's secret colour code by voice, or let Emkay crack yours. With pictures. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
@@ -21,6 +21,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
+    "ovos-patient-listening>=0.1.0a1",
     "ovos-workshop>=0.0.15,<10.0.0",
 ]
 

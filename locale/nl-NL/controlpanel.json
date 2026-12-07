@@ -18,5 +18,7 @@
  "codebreaker.mode": "Wie raadt",
  "codebreaker.guesses": "Pogingen",
  "codebreaker.intro": "Kraak een geheime kleurcode met je stem: zeg vier kleuren, en Emkay vertelt hoeveel er op de goede plek staan en hoeveel er een goede kleur op de verkeerde plek zijn. Of laat Emkay jouw code kraken. Makkelijke en moeilijke spellen, met het bord op het scherm. Zeg \"speel Codekraker\".",
- "codebreaker.rules": "Regels • Emkay verstopt een code van 4 kleuren uit 6 (makkelijk: 3 uit 4, moeilijk: 5 uit 8). Een kleur kan vaker voorkomen. • Raad hem door de kleuren op volgorde te zeggen, bijvoorbeeld: rood, blauw, groen, geel. • Een gouden pin: een goede kleur op de goede plek. • Een witte ring: een goede kleur, maar op de verkeerde plek. • Kraak de code in 10 pogingen (moeilijk: 12). • Of laat Emkay raden: bedenk een code en antwoord op elke poging met twee getallen - goede plek, en goede kleur op de verkeerde plek."
+ "codebreaker.rules": "Regels • Emkay verstopt een code van 4 kleuren uit 6 (makkelijk: 3 uit 4, moeilijk: 5 uit 8). Een kleur kan vaker voorkomen. • Raad hem door de kleuren op volgorde te zeggen, bijvoorbeeld: rood, blauw, groen, geel. • Een gouden pin: een goede kleur op de goede plek. • Een witte ring: een goede kleur, maar op de verkeerde plek. • Kraak de code in 10 pogingen (moeilijk: 12). • Of laat Emkay raden: bedenk een code en antwoord op elke poging met twee getallen - goede plek, en goede kleur op de verkeerde plek.",
+ "codebreaker.answer_seconds": "Bedenktijd (seconden)",
+ "codebreaker.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering."
 }
