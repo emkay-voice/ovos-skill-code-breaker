@@ -18,5 +18,7 @@
  "codebreaker.mode": "Quen adiviña",
  "codebreaker.guesses": "Intentos",
  "codebreaker.intro": "Rompe un código secreto de cores coa voz: di catro cores, e Emkay di cantas están no seu sitio e cantas son unha cor correcta no sitio equivocado. Ou deixa que Emkay rompa o teu código. Partidas fáciles e difíciles, co taboleiro na pantalla. Di \"xoga a Rompecódigos\".",
- "codebreaker.rules": "Regras • Emkay agocha un código de 4 cores entre 6 (fácil: 3 entre 4, difícil: 5 entre 8). Unha cor pode repetirse. • Adivíñao dicindo as cores en orde, por exemplo: vermello, azul, verde, amarelo. • Un pino dourado: unha cor correcta no seu sitio. • Un anel branco: unha cor correcta, pero no sitio equivocado. • Rompe o código en 10 intentos (difícil: 12). • Ou deixa que Emkay adiviñe: pensa un código e responde cada intento con dous números - no seu sitio, e cor correcta no sitio equivocado."
+ "codebreaker.rules": "Regras • Emkay agocha un código de 4 cores entre 6 (fácil: 3 entre 4, difícil: 5 entre 8). Unha cor pode repetirse. • Adivíñao dicindo as cores en orde, por exemplo: vermello, azul, verde, amarelo. • Un pino dourado: unha cor correcta no seu sitio. • Un anel branco: unha cor correcta, pero no sitio equivocado. • Rompe o código en 10 intentos (difícil: 12). • Ou deixa que Emkay adiviñe: pensa un código e responde cada intento con dous números - no seu sitio, e cor correcta no sitio equivocado.",
+ "codebreaker.answer_seconds": "Tempo para pensar (segundos)",
+ "codebreaker.answer_seconds.hint": "Canto tempo agarda en silencio unha resposta – escoitando sen palabra de activación – antes dun recordatorio amable."
 }

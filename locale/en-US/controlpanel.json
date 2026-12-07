@@ -18,5 +18,7 @@
  "codebreaker.mode": "Who guesses",
  "codebreaker.guesses": "Guesses",
  "codebreaker.intro": "Crack a secret colour code by voice: say four colours, and Emkay tells how many are in the right place and how many are a right colour in the wrong place. Or let Emkay crack your code. Easy and hard games, with the board on the screen. Say \"play Code Breaker\".",
- "codebreaker.rules": "Rules • Emkay hides a code of 4 colours from 6 (easy: 3 from 4, hard: 5 from 8). A colour can come more than once. • Guess it by saying the colours in order, for example: red, blue, green, yellow. • A gold pin: a right colour in the right place. • A white ring: a right colour, but in the wrong place. • Crack the code in 10 guesses (hard: 12). • Or let Emkay guess: think of a code, and answer each guess with two numbers - right place, and right colour in the wrong place."
+ "codebreaker.rules": "Rules • Emkay hides a code of 4 colours from 6 (easy: 3 from 4, hard: 5 from 8). A colour can come more than once. • Guess it by saying the colours in order, for example: red, blue, green, yellow. • A gold pin: a right colour in the right place. • A white ring: a right colour, but in the wrong place. • Crack the code in 10 guesses (hard: 12). • Or let Emkay guess: think of a code, and answer each guess with two numbers - right place, and right colour in the wrong place.",
+ "codebreaker.answer_seconds": "Time to think (seconds)",
+ "codebreaker.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
 }
