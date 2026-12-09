@@ -1,11 +1,11 @@
-# <img src='icon.png' card_color='#134E4A' width='50' height='50' style='vertical-align:bottom'/> Code Breaker
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/icon.png' card_color='#134E4A' width='50' height='50' style='vertical-align:bottom'/> Code Breaker
 
 **Crack a secret colour code by voice.** Emkay hides a code of four colours, and you guess it:
 *"red, blue, green, yellow"*. After each guess Emkay tells you how many are in the right place, and
 how many more are a right colour in the wrong place. Or turn it round, and let Emkay crack *your*
 code. The board is on the screen. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Code Breaker on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Code Breaker on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/screenshot.png' alt='Code Breaker on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-code-breaker/main/screenshot-portrait.png' alt='Code Breaker on a standing screen' height='300'/>
 
 ## Examples
 
